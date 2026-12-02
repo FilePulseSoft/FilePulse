@@ -82,7 +82,7 @@ FilePulse 是一款高效的对象信息搜索工具，对象包括 **文件** �
 ## 内存占用对比
 FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进行索引，这个是对标anytxt文件内容搜索功能。FilePulse内存稳定后最终占用264MB，硬盘占用877MB。anytxt内存占用307MB，磁盘占用1.4GB。
 
-如果关掉文件内容索引功能只进行文件名搜索，这个对标Everything，因为everything对文件内容搜索支持只在初级阶段。内存稳定后，此时FilePulse占253MB，everything是采用双进程模式总共占用246MB内存，我支持的功能多，多占几MB内存也正常吧。
+仅文件名搜索场景对标 Everything，因为 Everything 对文件内容搜索的支持还在初级阶段。内存稳定后，FilePulse 与 Everything 的内存占用几乎一样，都约 246MB。Everything 采用双进程模式，FilePulse 使用不内置浏览器版本，以公平比较算法性能。
 
 ## 与everything的比较文件名搜索，时间统计方式为浏览器请求查询接口，服务器等待响应时间，全部测速都非命中缓存
 

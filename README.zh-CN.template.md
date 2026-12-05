@@ -1,4 +1,4 @@
-<p align="right"><a href="README.md">English</a> | <b>简体中文</b></p>
+<p align="right"><a href="README.md">English</a> | <b>简体中文</b> | <a href="README.ar.md">العربية</a> | <a href="README.fr.md">Français</a> | <a href="README.ru.md">Русский</a> | <a href="README.es.md">Español</a></p>
 
 <div align="center">
 

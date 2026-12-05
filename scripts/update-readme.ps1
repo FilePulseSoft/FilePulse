@@ -3,14 +3,16 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $versionFile = Join-Path $root 'version.txt'
 
-# Template -> output. README.md is the English page GitHub shows by default; README.zh-CN.md is Chinese.
-$readmes = @(
-    @{ Template = 'README.template.md';       Output = 'README.md' },
-    @{ Template = 'README.zh-CN.template.md'; Output = 'README.zh-CN.md' }
-)
+# Every README*.template.md is rendered to the matching README*.md:
+# README.template.md -> README.md (English, GitHub default), README.zh-CN.template.md -> README.zh-CN.md, etc.
+$templates = @(Get-ChildItem -LiteralPath $root -Filter 'README*.template.md' -File | Sort-Object Name)
 
 if (-not (Test-Path -LiteralPath $versionFile)) {
     throw "Version file not found: $versionFile"
+}
+
+if ($templates.Count -eq 0) {
+    throw "No README*.template.md found in $root"
 }
 
 $version = (Get-Content -LiteralPath $versionFile -Raw -Encoding UTF8).Trim()
@@ -18,21 +20,17 @@ if ([string]::IsNullOrWhiteSpace($version)) {
     throw "Version file is empty: $versionFile"
 }
 
-foreach ($readme in $readmes) {
-    $templateFile = Join-Path $root $readme.Template
-    $outputFile = Join-Path $root $readme.Output
+foreach ($templateFile in $templates) {
+    $outputName = $templateFile.Name -replace '\.template\.md$', '.md'
+    $outputFile = Join-Path $root $outputName
 
-    if (-not (Test-Path -LiteralPath $templateFile)) {
-        throw "Template file not found: $templateFile"
-    }
-
-    $template = Get-Content -LiteralPath $templateFile -Raw -Encoding UTF8
+    $template = Get-Content -LiteralPath $templateFile.FullName -Raw -Encoding UTF8
     if ($template -notmatch '\{\{VERSION\}\}') {
-        throw "Template does not contain {{VERSION}} placeholder: $templateFile"
+        throw "Template does not contain {{VERSION}} placeholder: $($templateFile.FullName)"
     }
 
     $output = $template.Replace('{{VERSION}}', $version)
     Set-Content -LiteralPath $outputFile -Value $output -Encoding UTF8
 
-    Write-Output "$($readme.Output) updated to version $version"
+    Write-Output "$outputName updated to version $version"
 }

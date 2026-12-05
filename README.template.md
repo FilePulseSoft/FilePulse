@@ -8,7 +8,7 @@
 
 ![version](https://img.shields.io/badge/version-{{VERSION}}-2f80ed) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555) ![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-555)
 
-[Download](https://github.com/FilePulseSoft/FilePulse/releases) · [Website](https://www.filepulsesoft.com) · [Changelog](https://filepulsesoft.com/changelog) · [Video Tutorials](https://space.bilibili.com/3546884696180744)
+[Download](https://github.com/FilePulseSoft/FilePulse/releases) · [Website](https://www.filepulsesoft.com) · [Changelog](https://www.filepulsesoft.com/en/changelog) · [Video Tutorials](https://space.bilibili.com/3546884696180744)
 
 </div>
 
@@ -40,34 +40,27 @@
 
 ---
 ## Core Features
-- Core feature 1: File name search (similar to Everything) with advanced filters and millisecond responses.
-- Core feature 2: File content search (similar to AnyTXT). You can narrow the indexed scope by file name conditions first for fast retrieval. With a matching OCR processor configured, it can also search text in screenshots, scanned PDFs, and images embedded in documents.
-- Core feature 3: Quick Launch (similar to Listary) ranks results by your habits so you can find and launch things fast.
-- Core feature 4: File deduplication quickly compares files by size and fingerprint, with safe review and cleanup.
-- Core feature 5: Remote preview and transfer, with cross-node preview, upload, download, and remote file location.
-- Core feature 6: Automatic remote folder sync, with local/remote folder mapping, scheduled sync, stable reconnection, and deletion tracking.
-- Core feature 7: Shared access with controlled share links for easy collaboration and distribution.
-- Core feature 8: Launcher Panel (similar to a quick-launch dock) to organize frequently used tools and launch them with one click.
-- Core feature 9: Visual search — use an image, screenshot, or video to find similar images or matching video clips.
-- Core feature 10: Audio search — use a sound clip to find the same recording in indexed audio and video, and jump to the time it appears.
-- Core feature 11: Browser bookmark search across local browsers by title, URL, or bookmark folder path, opening results in the original browser.
-- Extended capability: Cluster networking with up to 256 servers. All nodes are equal and support cross-node search and remote operations.
 
----
+1. **File name search**: filter quickly by name, path, size, and extension, with wildcards, regular expressions, and Pinyin.
+2. **File content search**: search inside documents with regex, tokenization, and relevance scoring, plus highlights and previews. With OCR configured, it also searches text in screenshots, scanned PDFs, and images embedded in documents.
+3. **Visual search**: upload an image or video, or paste a screenshot, to find visually similar images and matching video clips.
+4. **Audio search**: choose a sound clip to find the same recording in local or connected remote media and see where it occurs.
+5. **Bookmark search**: search the bookmarks of every browser profile on this computer at once by title, URL, or folder path, and open them in the matching browser.
+6. **Context search**: start directly from the current folder or active window to locate files, UI controls, and on-screen text.
+7. **Quick Launch**: launch apps and folders in one keystroke, ranked by your habits.
+8. **Launcher Panel**: similar to a quick-launch dock, group frequently used tools and launch them with one click.
+9. **File deduplication**: compare duplicates by size and signature, review first, then clean up safely.
+10. **Remote preview and transfer**: preview, upload, download, and locate files across nodes, with resumable transfers.
+11. **Automatic remote folder sync**: keep mapped local and remote folders in sync on a schedule, with automatic reconnection and deletion tracking.
+12. **Quick preview**: lightweight previews of documents, images, and media.
+13. **AI conversations**: contextual AI chats with image uploads and persistent history.
+14. **Shared access**: create controlled share links for easy collaboration and delivery.
+15. **Search workspace**: keep complex searches organized with grouping, pinned items, custom sorting, and search annotations.
+16. **Space Map**: explore disk usage in an interactive treemap with multi-level drill-down.
+17. **Visual search expressions**: combine multiple conditions with AND, OR, and NOT in a visual condition builder.
+18. **Cluster networking**: clusters of up to 256 servers that can mix Windows, macOS, and Linux. All nodes are equal, with cross-node search and remote operations.
 
-## End-to-End Workflow (v{{VERSION}})
-
-1. File name search: filter quickly by name, path, size, and extension.
-2. File content search: full-text search, relevance ranking, and match highlighting.
-3. Visual search: use an image, screenshot, or video to find similar images and matching video clips.
-4. Audio search: use a sound clip to find the same recording and jump to the time it appears.
-5. Bookmark search: find bookmarks across browsers by title, URL, or bookmark folder path.
-6. Quick Launch: launch apps and folders instantly by keyword.
-7. File deduplication: find redundant files and clean them up safely.
-8. Remote transfer: upload, download, and locate files across nodes.
-9. Automatic remote folder sync: local and remote mapped folders stay in sync automatically.
-10. Quick preview: lightweight preview of documents, images, and media.
-11. Shared access: create share links on demand for easy collaboration and delivery.
+See the [User Guide](https://www.filepulsesoft.com/en/guide#guide-workflow) for detailed usage and [Use Cases](https://www.filepulsesoft.com/en/cases) for real-world scenarios.
 
 ---
 
@@ -76,40 +69,151 @@
 1. **The core file name search algorithm is fully in-house** and is not a wrapper around any existing disk search system.
 2. **File content search is supported.** Once a file is saved, the content of files matching the index rules is updated in the search index in real time.
 3. **Multimodal search is supported.** Use an image, screenshot, or video to find similar images and video clips, use a sound clip to find the moment it appears in audio and video, and search bookmarks across browsers. With OCR configured, you can also search text in images and scanned documents.
-4. **Cluster search is supported**, with up to **256 servers in one cluster**. Every node is equal, and tracking changes on target disks is optional.
+4. **Cluster search is supported**, with up to **256 servers in one cluster** that can mix Windows, macOS, and Linux nodes. Every node is equal, results are sorted globally across the whole cluster, and tracking changes on target disks is optional.
 5. **Remote operations are supported**, including **remote download**, **locating remote files in File Explorer**, **opening remote node files with normal privileges**, and **opening remote node files with administrator privileges**.
 6. **Complex logical expressions are supported**, including NOT, AND, OR, and parentheses.
 7. **High-performance Pinyin search**, **Pinyin initials search**, and **Chinese search** are supported.
 8. **HTTP/1.1, HTTP/2, and HTTP/3 are supported**, enabling **remote operations**, **complex remote queries**, and **remote playback**.
 9. **Folder sizes are calculated in real time**, and all data is **synced in real time**.
 10. **Memory grows and shrinks dynamically**; when a large number of files are deleted, memory is **reclaimed automatically**.
-11. **Dark mode is supported.**
+11. **Light and dark themes are supported**, and the interface is available in 6 languages: 简体中文, English, العربية, Français, Русский, and Español.
 
-## Downloads
+---
 
-- [https://github.com/FilePulseSoft/FilePulse/releases](https://github.com/FilePulseSoft/FilePulse/releases/)
-- [https://www.filepulsesoft.com](https://www.filepulsesoft.com/)
+## Platforms and Downloads
 
-## Video Tutorials
-- [https://space.bilibili.com/3546884696180744](https://space.bilibili.com/3546884696180744)
+FilePulse runs natively on Windows, macOS, and Linux for both x86_64 and ARM64, with identical features on every platform. Each platform has two editions:
 
-## Team
-- [https://www.filepulsesoft.com/team](https://www.filepulsesoft.com/team)
+- **Desktop**: recommended for most users; includes the native desktop app.
+- **Server**: for headless servers and browser-based deployments; no native desktop app.
+
+Pick a package from [Releases](https://github.com/FilePulseSoft/FilePulse/releases) using the table below:
+
+| System | Desktop | Server |
+|--------|---------|--------|
+| Windows x86_64 | `FilePulse-desktop-windows-x86_64.zip` | `FilePulse-server-windows-x86_64.zip` |
+| Windows ARM64 | `FilePulse-desktop-windows-aarch64.zip` | `FilePulse-server-windows-aarch64.zip` |
+| macOS Apple Silicon | `FilePulse-desktop-macos-arm64-app.zip` | `FilePulse-server-macos-arm64-app.zip` |
+| macOS Intel | `FilePulse-desktop-macos-x86_64-app.zip` | `FilePulse-server-macos-x86_64-app.zip` |
+| Linux x86_64 | `FilePulse-desktop-linux-x86_64-appimage.zip` | `FilePulse-server-linux-x86_64-appimage.zip` |
+| Linux ARM64 | `FilePulse-desktop-linux-arm64-appimage.zip` | `FilePulse-server-linux-arm64-appimage.zip` |
+
+On macOS, `-app` packages contain an application bundle; on Linux, `-appimage` packages contain an AppImage. Packages without these suffixes contain a single executable. You can also open the [download page](https://www.filepulsesoft.com/en/down), which detects your system and recommends the right package.
 
 ---
 
 ## Getting Started
 
-1. **On Windows, double-click `FilePulse.exe` to start.** The program elevates its privileges automatically when needed.
-2. **Open a browser**, go to `http://127.0.0.1`, and sign in with the default username and password, both `root`, to reach the search page.
+### Windows
+
+1. Extract the complete package into its own folder (use a new folder for upgrades as well).
+2. Double-click `FilePulse.exe` to start. FilePulse elevates its privileges automatically when needed.
+
+### macOS
+
+**.app bundle**: move the app to another directory (such as `/Applications`) instead of running it from Downloads, then open Terminal in that directory and run:
+
+```bash
+xattr -dr com.apple.quarantine FilePulse.app
+chmod +x FilePulse.app/Contents/MacOS/*
+```
+
+**Executable**: open Terminal in the app directory and run:
+
+```bash
+chmod +x FilePulse
+sudo ./FilePulse
+```
+
+- If macOS blocks it, open **System Settings → Privacy & Security** and click **Open Anyway**.
+- To include protected folders such as Desktop, Documents, and Downloads in search, add and enable Terminal.app or FilePulse.app under **System Settings → Privacy & Security → Full Disk Access**.
+
+### Linux
+
+Tested on Debian, Ubuntu, Arch Linux, and CachyOS, with support for both X11 and Wayland.
+
+**AppImage**:
+
+```bash
+chmod +x ./FilePulse.AppImage
+sudo ./FilePulse.AppImage
+```
+
+**Executable** (on Ubuntu/Debian, install the dependencies first):
+
+```bash
+sudo apt install -y libxdo3 libunwind-15 libayatana-appindicator3-1 libwebkit2gtk-4.1-0
+chmod +x FilePulse
+sudo ./FilePulse
+```
+
+Background startup scripts for macOS and Linux are on the [download page](https://www.filepulsesoft.com/en/down).
+
+### Sign In
+
+Open a browser, go to `http://127.0.0.1`, and sign in with the default username and password, both `root`.
+
+- FilePulse uses ports 80 (HTTP) and 443 (HTTPS) by default. If either is in use, it picks an available port pair between 80 and 10000, saves it to `config.json`, and restarts automatically; the startup notice shows the new address.
+- Every device gets a 30-day free trial.
+
+See [User Guide · Getting Started](https://www.filepulsesoft.com/en/guide#guide-startup) for the full steps.
 
 ### Notes
-- If the FilePulse.exe icon shows a shield after downloading, move it to another folder until the shield disappears. Otherwise, opening a target with normal privileges will not work. You can ignore this if you do not need that feature.
-- When run normally, the program switches to administrator privileges automatically. Do not enable "Run this program as an administrator" on the Compatibility tab of FilePulse.exe's properties; as mentioned above, that also prevents opening targets with normal privileges. You can ignore this if you do not need that feature.
-- If you see "The volume change journal is not active", one of the drives has a problem. Edit config.json and remove that drive from drive_list.
-- After upgrading, it is best to put the newly downloaded FilePulse in a new folder so old and new configurations do not conflict.
-- The software is currently packed, which may trigger antivirus false positives. Add FilePulse.exe to your allowlist to resolve this.
-- New users get a 30-day free trial.
+
+- **Shield icon (Windows)**: if the `FilePulse.exe` icon shows a shield, move it to another folder until the shield disappears; otherwise, opening targets with normal privileges will not work. You can ignore this if you do not need that feature.
+- **Compatibility settings (Windows)**: do not enable "Run this program as an administrator" on the Compatibility tab of `FilePulse.exe`'s properties; it also prevents opening targets with normal privileges.
+- **"The volume change journal is not active" (Windows)**: one of the drives has a problem. Remove it from `drive_list` in `config.json`.
+- **Upgrades**: put the new version in a new folder so old and new configurations do not conflict.
+- **Bulk file changes**: the operating system's file-event queue has a finite capacity. If a large number of files change in a very short time (for example, deleting 10,000 files within one second), some file information may be temporarily missed. This is an operating-system limitation; restart FilePulse to resynchronize.
+
+---
+
+## Supported File Types
+
+| Type | Formats |
+|------|---------|
+| Plain text | txt, md, json, py, js, css, xml, csv, log, and more |
+| Documents | docx, xlsx, pptx, pdf, rtf, html, htm |
+| E-books | epub, fb2 |
+| OCR (text in images) | png, jpg, jpeg, webp, bmp, tiff, plus screenshots, scanned pages, and embedded images in docx, xlsx, pptx, and pdf |
+| Visual search | jpg, jpeg, png, webp, bmp, tiff, mp4, mov, mkv, avi, webm (video requires FFmpeg) |
+| Audio search | mp3, mp4 (requires FFmpeg) |
+
+Choose handlers by file type in **Settings → Content Rules / Handler Profiles**. See the [User Guide](https://www.filepulsesoft.com/en/guide#guide-supported-types) for details.
+
+---
+
+## Keyboard Shortcuts
+
+| Global Shortcut | Description |
+|-----------------|-------------|
+| `Alt + Q` | Search within the currently open folder or dialog, then adjust the scope if needed |
+| `` Alt + ` `` | Open the file name search page, auto-filling the current file manager path on Windows, macOS, and Linux |
+| `` Win + ` `` | Open the file content search page |
+| `Alt + F` | Open Quick Launch and run a program instantly by typing a few keywords |
+| `Alt + W` | Open the Launcher Panel |
+
+| Web UI Shortcut | Description |
+|-----------------|-------------|
+| `Alt + 1` / `Alt + 2` / `Alt + 3` | Switch Content Plugin |
+| `Alt + 4` | On the search and Quick Launch pages, change the search type (folders and files, folders, files) |
+| `Alt + 1` / `Alt + 2` | Switch groups in the Launcher Panel |
+| `Ctrl + Alt + 9` | Audio search |
+| `Ctrl + Alt + 0` | Bookmark search |
+| `Ctrl + Alt + ←/→` | Switch tabs |
+| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + ←/→` | Switch pages |
+| `↑/↓` | Select items in the search results table |
+| `←/→` | Open the menu for the selected item; rewind/fast-forward 5 seconds in video preview |
+| `Ctrl + ←/→` (video preview) | Rewind/fast-forward 30 seconds |
+| `Alt + Enter` | Show the video preview in full screen |
+| `Enter` | Run the menu item |
+| `Space` | Quick remote preview of the selected file |
+| `Alt + /` | Select the search text on the page |
+| `Ctrl + Enter` | Locate the target in File Explorer |
+| `Ctrl + C` | Copy the target file |
+| `Ctrl + X` | Cut the target file |
+
+---
 
 ## Memory Usage Comparison
 FilePulse indexed 2.27 million file names across the whole disk plus the content of 71,120 Python files, benchmarked against AnyTXT's file content search. After memory stabilized, FilePulse used 264 MB of RAM and 877 MB of disk space, while AnyTXT used 307 MB of RAM and 1.4 GB of disk space.
@@ -193,86 +297,47 @@ The version available to users may be packed, which reduces performance. Media r
 
 ---
 
-## Keyboard Shortcuts
+## Pricing and Licensing
 
-| Global Shortcut | Description                                                                                                                         |
-|-----------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| alt+`           | Open the file name search page. Pressing alt+` while a Windows folder is focused makes the search system search only within that folder and its subfolders |
-| win+`           | Open the file content search page                                                                                                   |
-| alt+f           | Open Quick Launch to run a program instantly by typing a few keywords                                                               |
-| alt+w           | Open the Launcher Panel, where you can add your own path icons and open them later with a double-click                             |
+- **Pro**: $19/year (USD). Every device includes a 30-day free trial, with all features included.
+- **Enterprise**: all Pro features plus volume license management, dedicated technical support, and priority feature updates. Contact us for pricing.
 
-| Web UI Shortcut                                          | Description                                                                                         |
-|----------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-| `Alt + 1` / `Alt + 2` / `Alt + 3`                        | Switch Content Plugin                                                                               |
-| `Alt + 4`                                                | On the search and Quick Launch pages, quickly change the search type (folders and files, folders, files) |
-| `Alt + 1` / `Alt + 2`                                    | In the Launcher Panel, quickly switch groups                                                        |
-| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + Left/Right` | Switch pages                                                                                        |
-| `Up/Down arrow keys`                                     | Select items in the search results table                                                            |
-| `Left/Right arrow keys`                                  | Open the menu for the selected item                                                                 |
-| `Enter`                                                  | Run the menu item                                                                                   |
-| `Space`                                                  | Quick remote preview of the selected file                                                           |
-| `Alt + /`                                                | Select the search text on the page                                                                  |
-| `Ctrl + Enter`                                           | Quickly locate the target in File Explorer                                                          |
-| `Ctrl + C`                                               | Copy the target file                                                                                |
-| `Ctrl + X`                                               | Cut the target file                                                                                 |
-
+See the [pricing page](https://www.filepulsesoft.com/en/pricing) for details.
 
 ---
 
 ## Advanced Usage
 
-### **Replacing the Certificate**
+The official User Guide covers these topics in full:
 
-The bundled certificate is a **development certificate**. To use a real certificate, replace the files in the `certs` directory.
+- [Replacing the certificate and enabling HTTP/3](https://www.filepulsesoft.com/en/guide#guide-advanced): replace the development certificate in the `certs` directory to use HTTP/3 normally.
+- [Advanced expressions and advanced content search](https://www.filepulsesoft.com/en/guide#guide-advanced): simple and advanced expressions, plus the normal and linear search modes.
+- [Connecting to remote servers and mounting remote drives](https://www.filepulsesoft.com/en/guide#guide-advanced), including Windows WebDAV and share mapping.
+- [config.json reference](https://www.filepulsesoft.com/en/guide#guide-configuration): ports, monitored drives, hotkeys, `max_batch`, and more.
+- [Troubleshooting](https://www.filepulsesoft.com/en/guide#guide-troubleshooting): what to do when building the content index fails or gets stuck.
+- [Developer API](https://www.filepulsesoft.com/en/developers): use FilePulse search through its API.
 
-### **Enabling HTTP/3**
+---
 
-**HTTP/2 and HTTP/3** are both enabled by default, but because of the development certificate, connections may fall back to **HTTP/2** automatically.  
-After switching to a **real certificate**, **HTTP/3** works normally.
+## More Resources
 
-### **Advanced Expressions**
+- [User Guide](https://www.filepulsesoft.com/en/guide)
+- [Use Cases](https://www.filepulsesoft.com/en/cases)
+- [Changelog](https://www.filepulsesoft.com/en/changelog)
+- [Previous Releases](https://github.com/FilePulseSoft/FilePulse/releases)
+- [Video Tutorials (Bilibili)](https://space.bilibili.com/3546884696180744)
+- [Team](https://www.filepulsesoft.com/en/team)
 
-When Advanced expression is off, simple expressions are used. The Search Content and Path boxes support NOT (!), AND (space), OR (|), left parenthesis ((), and right parenthesis ()).
+## Other Products
 
-When Advanced expression is on, advanced expressions are used. The Search Content and Path boxes support NOT <not>, AND <and>, OR <or>, left parenthesis <left>, and right parenthesis <right>.
+| Product | Description |
+|---------|-------------|
+| [PulseDNS](https://www.filepulsesoft.com/en/pulsedns) | High-performance DNS server with UDP/TCP/DoH/DoT/DoQ, intelligent caching, ad blocking, and real-time monitoring (free) |
+| [PulseGesture](https://www.filepulsesoft.com/en/pulsegesture) | Custom mouse gestures that run shortcuts, commands, and app-specific actions on the current window, for Windows, macOS, and Linux (free core) |
+| [PulseGate](https://www.filepulsesoft.com/en/pulsegate) | Transparent traffic filtering and gateway protection for OpenWrt and Linux routers (free) |
 
-### **Advanced File Content Search**
+## Contact and Security
 
-When Linear Search is off, normal search is used, with four search modes: normal, regular expression, prefix match, and fuzzy match. Fuzzy match has the worst performance and should be avoided when possible. Prefix match must start from at least two tokens, and simple expressions separate terms with spaces, so prefix match requires advanced expressions.
-
-When Linear Search is on, linear search is used, with two search modes: wildcard search and regular expression search. Both match every file that needs to be queried one by one, so performance is lower.
-
-### **Connecting to a Remote Server**
-On the login page, enter the remote server's address and port in the API Base URL field, for example `https://abc.com:443`, then enter the username and password to connect to the remote server.
-
-### **Mounting Remote Drives**
-1. Add the target server's address, port, username, and password under Remote Servers, and the system connects to the target server automatically. Use https:// in the address for HTTP/2 and HTTP/3, and http:// for HTTP/1.1.
-2. After connecting, mount the target server's drives locally: click Mount Servers, select the server name you just connected, and enter the address of the server you are currently accessing as the callback address.
-3. Mounting takes a few seconds depending on how many files the target server has. Once it finishes, you can search the remote server's file names and file contents just like local ones. Searching remote file contents transfers a large amount of data, so using score mode to fetch only the top 10 is recommended.
-
-### **Changing the Configuration**
-
-Some settings cannot be changed in the web UI yet and must be edited manually in the configuration file `config.json`.
-
-server_name is the server name.
-
-username, password, and last_password_change hold the administrator account information, which can now be changed in the web UI. Once the password is changed, all previously issued tokens become invalid. For example, if a browser has remembered a token, searches made with the old token will be rejected by the server after the password changes.
-
-port_https and port_http are the ports used by the server.
-
-drive_list is the list of drives monitored on the server. If you change drive_list, it is best to delete the index folder so the content index is rebuilt.
-
-hot_keys defines the hotkeys. There are currently two types: default_page opens a page with a shortcut, and current_path checks whether the focus is a Windows folder and, if so, opens the search system scoped to that folder and its subfolders.
-
-open_link_after_boot controls whether the browser opens automatically after the software starts.
-
-max_batch is the batch size. A larger value builds the content search index faster but needs a more powerful machine. The default of 10 is very conservative. My machine has plenty of memory, a fast CPU, and a fast SSD, so I set it to 500, which speeds up building dramatically.
-
-### **Troubleshooting**
-
-If memory cannot be allocated while building the content index, max_batch is set too high. Edit `config.json`, set `max_batch` to a smaller value, and run the program again.
-
-If building the content index gets stuck, delete all entries under rules in `rules.json`, which clears all rules, and run the program again.
-
-Build results are stored in the `index` directory, which you can delete at any time to rebuild. I recommend not indexing extremely large plain-text files. For example, a 500 MB Word document that is mostly images is fine, but a 500 MB plain-text file full of text can take the search system a very long time to build, and such a large plain-text file also uses a huge amount of memory while building.
+- Sales and technical support: [inquiry@filepulsesoft.com](mailto:inquiry@filepulsesoft.com)
+- Download FilePulse only from [filepulsesoft.com](https://www.filepulsesoft.com) or the [FilePulseSoft](https://github.com/FilePulseSoft) GitHub organization.
+- To report a security issue, follow the [security guidelines](https://www.filepulsesoft.com/en/security).

@@ -8,7 +8,7 @@
 
 ![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-2.37.1-2f80ed) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS%20%7C%20Linux-555) ![架构](https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x86__64%20%7C%20aarch64-555)
 
-[下载](https://github.com/FilePulseSoft/FilePulse/releases) · [官网](https://www.filepulsesoft.com) · [更新日志](https://filepulsesoft.com/changelog) · [视频教程](https://space.bilibili.com/3546884696180744)
+[下载](https://github.com/FilePulseSoft/FilePulse/releases) · [官网](https://www.filepulsesoft.com) · [更新日志](https://www.filepulsesoft.com/zh/changelog) · [视频教程](https://space.bilibili.com/3546884696180744)
 
 </div>
 
@@ -40,34 +40,27 @@
 
 ---
 ## 核心功能
-- 核心功能1：文件名搜索（类似 Everything），支持复杂筛选，毫秒级响应。
-- 核心功能2：文件内容搜索（类似 AnyTXT），支持提前按文件名条件筛选索引范围，检索响应快。配置相应的 OCR 处理器后，也可搜索截图、扫描 PDF 和文档内嵌图片中的文字。
-- 核心功能3：快速启动器（类似 Listary），按习惯排序结果，快速定位并启动。
-- 核心功能4：文件去重，按大小与特征快速比对重复文件，支持安全复核与清理。
-- 核心功能5：远程预览与传输，支持跨节点预览、上传、下载与远程定位。
-- 核心功能6：文件夹自动远程同步，支持本地/远程目录映射、周期同步、稳定重连与删除记录追踪。
-- 核心功能7：共享访问，支持受控共享入口，便于协作分发。
-- 核心功能8：启动器面板（类似音速启动），可整理常用工具并一键启动。
-- 核心功能9：视觉搜索，用图片、截图或视频查找相似图片或匹配的视频片段。
-- 核心功能10：听觉搜索，用一段声音在已索引的音视频中查找同一录音，并定位到出现的时间。
-- 核心功能11：浏览器收藏夹搜索，跨本机浏览器按标题、网址或收藏夹路径查找，并在原浏览器中打开。
-- 扩展能力：集群组网，最多支持 256 台服务器，节点平等，支持跨节点搜索与远程操作。
 
----
+1. **文件名搜索**：按名称、路径、大小、扩展名快速筛选，支持通配符、正则表达式与拼音。
+2. **文件内容搜索**：在文档内部进行正则、分词与评分检索，支持高亮与预览；配置 OCR 后还能检索截图、扫描 PDF 和文档内嵌图片中的文字。
+3. **视觉搜索**：上传图片或视频，或直接粘贴截图，查找视觉相似的图片和匹配的视频片段。
+4. **听觉搜索**：选择一段声音，在本机或已连接的远程素材库中查找同一录音，并定位出现的时间。
+5. **收藏夹搜索**：一次检索本机所有浏览器各个配置文件的收藏夹，按标题、网址或收藏夹路径匹配，并在对应浏览器中打开。
+6. **上下文搜索**：从当前文件夹或活动窗口直接开始搜索，快速定位文件、界面组件和屏幕文字。
+7. **快速启动器**：按关键字一键启动应用与文件夹，排序更符合使用习惯。
+8. **启动器面板**：类似音速启动，分组整理常用工具，一键启动。
+9. **文件去重**：按大小与特征比对重复文件，先复核再安全清理。
+10. **远程预览与传输**：跨节点预览、上传、下载、定位文件，支持断点续传。
+11. **文件夹自动远程同步**：本地与远程映射目录周期同步，断线自动重连，并追踪删除记录。
+12. **快速预览**：轻量预览文档、图片与多媒体内容。
+13. **AI 会话**：支持上下文会话与图片上传，并保留历史会话。
+14. **共享访问**：按需生成受控的共享入口，便于协作交付。
+15. **搜索工作区**：通过分组、置顶、自定义排序与搜索注解，持续整理复杂的搜索任务。
+16. **空间地图**：以交互式矩形树图查看磁盘空间分布，支持多层级下钻。
+17. **可视化搜索表达式**：在条件构建器中用与、或、非自由组合多个搜索条件。
+18. **集群组网**：最多 256 台服务器组成集群，可混合 Windows、macOS、Linux，节点平等，支持跨节点搜索与远程操作。
 
-## 全链路工作流（v2.37.1）
-
-1. 文件名搜索：按名称、路径、大小、扩展名快速筛选。
-2. 文件内容搜索：支持全文检索、评分排序与命中高亮。
-3. 视觉搜索：用图片、截图或视频查找相似图片与匹配的视频片段。
-4. 听觉搜索：用一段声音查找同一录音，并定位到出现的时间。
-5. 收藏夹搜索：跨浏览器按标题、网址或收藏夹路径查找书签。
-6. 快速启动器：按关键字快速启动应用与目录。
-7. 文件去重：定位冗余文件并进行安全清理。
-8. 远程传输：跨节点上传、下载、定位文件。
-9. 文件夹自动远程同步：本地与远程映射目录持续自动同步，更新更省心。
-10. 快速预览：轻量预览文档、图片与多媒体内容。
-11. 共享访问：按需生成共享入口，便于协作交付。
+各功能的详细用法见[使用指南](https://www.filepulsesoft.com/zh/guide#guide-workflow)，真实场景见[使用案例](https://www.filepulsesoft.com/zh/cases)。
 
 ---
 
@@ -76,40 +69,151 @@
 1. **文件名核心搜索算法自主可控**，未套壳任何现成的磁盘搜索系统。
 2. **支持文件内容搜索**，文件保存后，符合索引规则的文件内容会实时更新到搜索索引中。
 3. **支持多模态搜索**，可用图片、截图或视频查找相似图片与视频片段，可用一段声音定位到音视频中出现的时间，还可跨浏览器搜索收藏夹；配置 OCR 后还能搜索图片和扫描件中的文字。
-4. **支持集群搜索**，最多支持 **256 台服务器组成集群**，每一个节点是平等的，可选是否跟踪目标磁盘变动。
+4. **支持集群搜索**，最多支持 **256 台服务器组成集群**，可混合 Windows、macOS、Linux 节点，每一个节点是平等的，搜索结果在整个集群内统一排序，可选是否跟踪目标磁盘变动。
 5. **支持远程操作**，包括 **远程下载**、**远程定位资源管理器中文件**、**普通权限打开远程节点文件**、**管理员权限打开远程节点文件**。
 6. **支持复杂逻辑表达式**，包括非、与、或、左括号、右括号。
 7. 支持 **高性能拼音搜索**、**拼音首字母搜索**、**中文搜索**。
 8. **支持 HTTP1.1/HTTP2 / HTTP3 协议**，可 **远程操作** 与 **远程复杂查询**，支持 **远程播放**。
 9. **文件夹大小实时计算**，所有数据 **实时同步**。
 10. **内存动态增减**，当大量文件删除时，内存会 **自动回收**。
-11. **支持暗色模式**
-
-## 下载地址
-
-- [https://github.com/FilePulseSoft/FilePulse/releases](https://github.com/FilePulseSoft/FilePulse/releases/)
-- [https://www.filepulsesoft.com](https://www.filepulsesoft.com/)
-
-## 视频教程
-- [https://space.bilibili.com/3546884696180744](https://space.bilibili.com/3546884696180744)
-
-## 团队介绍
-- [https://www.filepulsesoft.com/team](https://www.filepulsesoft.com/team)
+11. **支持亮色/暗色主题**，界面提供简体中文、English、العربية、Français、Русский、Español 6 种语言。
 
 ---
 
-## 启动说明
+## 平台支持与下载
 
-1. **Windows 下双击 `FilePulse.exe` 启动**，程序会在需要时自动提权。
-2. **打开浏览器**，打开`http://127.0.0.1`然后输入默认用户名和密码都是`root`即可进入搜索页面
+Windows、macOS、Linux 均原生支持 x86_64 与 ARM64，各平台功能完全一致。每个平台提供两种版本：
+
+- **Desktop 版**：推荐绝大多数用户选择，包含桌面原生应用。
+- **Server 版**：适合无图形界面的服务器和浏览器访问场景，不包含桌面原生应用。
+
+在 [Releases](https://github.com/FilePulseSoft/FilePulse/releases) 中按下表选择安装包：
+
+| 系统 | Desktop 版 | Server 版 |
+|------|-----------|-----------|
+| Windows x86_64 | `FilePulse-desktop-windows-x86_64.zip` | `FilePulse-server-windows-x86_64.zip` |
+| Windows ARM64 | `FilePulse-desktop-windows-aarch64.zip` | `FilePulse-server-windows-aarch64.zip` |
+| macOS Apple Silicon | `FilePulse-desktop-macos-arm64-app.zip` | `FilePulse-server-macos-arm64-app.zip` |
+| macOS Intel | `FilePulse-desktop-macos-x86_64-app.zip` | `FilePulse-server-macos-x86_64-app.zip` |
+| Linux x86_64 | `FilePulse-desktop-linux-x86_64-appimage.zip` | `FilePulse-server-linux-x86_64-appimage.zip` |
+| Linux ARM64 | `FilePulse-desktop-linux-arm64-appimage.zip` | `FilePulse-server-linux-arm64-appimage.zip` |
+
+macOS 带 `-app` 的是应用程序包，Linux 带 `-appimage` 的是 AppImage；去掉这两个后缀的安装包是单个可执行文件。也可以打开[官网下载页](https://www.filepulsesoft.com/zh/down)，自动识别系统并推荐合适的版本。
+
+---
+
+## 快速开始
+
+### Windows
+
+1. 把安装包完整解压到一个单独的文件夹（升级时也建议使用新的文件夹）。
+2. 双击 `FilePulse.exe` 启动，程序会在需要时自动提权。
+
+### macOS
+
+**.app 版本**：先把应用移到其他目录（如 `/Applications`），不要直接在"下载"目录运行，然后在应用所在目录打开终端执行：
+
+```bash
+xattr -dr com.apple.quarantine FilePulse.app
+chmod +x FilePulse.app/Contents/MacOS/*
+```
+
+**可执行文件版本**：在程序目录打开终端执行：
+
+```bash
+chmod +x FilePulse
+sudo ./FilePulse
+```
+
+- 如果被系统拦截：打开「系统设置 → 隐私与安全性」，点击「仍要打开」。
+- 如需搜索"桌面、文稿、下载"等受保护目录，请在「系统设置 → 隐私与安全性 → 完全磁盘访问权限」中添加并开启 Terminal.app 或 FilePulse.app。
+
+### Linux
+
+已在 Debian、Ubuntu、Arch Linux 和 CachyOS 上测试，支持 X11 与 Wayland。
+
+**AppImage 版本**：
+
+```bash
+chmod +x ./FilePulse.AppImage
+sudo ./FilePulse.AppImage
+```
+
+**可执行文件版本**（Ubuntu/Debian 需先安装依赖库）：
+
+```bash
+sudo apt install -y libxdo3 libunwind-15 libayatana-appindicator3-1 libwebkit2gtk-4.1-0
+chmod +x FilePulse
+sudo ./FilePulse
+```
+
+macOS 和 Linux 的后台运行脚本见[官网下载页](https://www.filepulsesoft.com/zh/down)。
+
+### 登录
+
+打开浏览器访问 `http://127.0.0.1`，默认用户名和密码都是 `root`。
+
+- 默认使用 80（HTTP）和 443（HTTPS）端口；端口被占用时，FilePulse 会自动在 80–10000 之间选择可用端口、写入 `config.json` 并重启，启动提示会显示新地址。
+- 每台设备可免费试用 30 天。
+
+完整步骤见[使用指南 · 启动说明](https://www.filepulsesoft.com/zh/guide#guide-startup)。
 
 ### 注意事项
-- 下载程序后如果FilePulse.exe图标上显示一个盾牌，请将其放置到其他文件夹直到没有盾牌为止，否则会影响以普通权限打开某一个目标，如果你不需要这个功能可以忽略。
-- 如果以普通方式运行，程序会自动切换至管理员权限，但是请不要在FilePulse.exe属性的兼容性标签中设置以管理员身份运行此程序，如果设置兼容性将会和前面提到的一样无法使用普通权限打开某一目标，如果你不需要这个功能可以忽略。
-- 如果出现“卷更改日志处于非活动状态”则说明有一个盘符有问题，你需要修改config.json将drive_list移除有问题的盘符。
-- 版本升级后最好将新下载的FilePulse单独放到一个新文件夹，以免旧的配置和新的配置冲突。
-- 软件目前加了壳，可能会引起杀毒软件误报，请将FilePulse.exe添加为白名单即可解决。
-- 新用户30天免费试用
+
+- **盾牌图标（Windows）**：如果 `FilePulse.exe` 图标上显示盾牌，请把它移到其他文件夹直到盾牌消失，否则无法以普通权限打开目标。不需要这个功能可以忽略。
+- **兼容性设置（Windows）**：不要在 `FilePulse.exe` 属性的"兼容性"选项卡中勾选"以管理员身份运行此程序"，否则同样无法以普通权限打开目标。
+- **卷更改日志处于非活动状态（Windows）**：说明某个盘符有问题，请在 `config.json` 的 `drive_list` 中移除该盘符。
+- **版本升级**：建议把新版本放到新的文件夹，避免新旧配置冲突。
+- **大批量文件变动**：操作系统的文件事件队列容量有限，短时间内大量修改文件（例如 1 秒内删除 1 万个文件）时，个别文件信息可能暂时遗漏。这是操作系统的限制，重启 FilePulse 即可重新同步。
+
+---
+
+## 支持搜索的文件类型
+
+| 类型 | 格式 |
+|------|------|
+| 纯文本 | txt、md、json、py、js、css、xml、csv、log 等 |
+| 文档 | docx、xlsx、pptx、pdf、rtf、html、htm |
+| 电子书 | epub、fb2 |
+| OCR 图片文字 | png、jpg、jpeg、webp、bmp、tiff，以及 docx、xlsx、pptx、pdf 中的截图、扫描页和内嵌图片 |
+| 视觉搜索 | jpg、jpeg、png、webp、bmp、tiff、mp4、mov、mkv、avi、webm（视频需要 FFmpeg） |
+| 听觉搜索 | mp3、mp4（需要 FFmpeg） |
+
+可在「设置 → 内容规则 / 处理器配置」中按文件类型选择处理器，详见[使用指南](https://www.filepulsesoft.com/zh/guide#guide-supported-types)。
+
+---
+
+## 快捷键
+
+| 全局快捷键 | 说明 |
+|-----------|------|
+| `Alt + Q` | 在当前打开的文件夹或对话框中搜索，之后可调整搜索范围 |
+| `` Alt + ` `` | 打开文件名搜索页面；在 Windows、macOS、Linux 上会自动带入当前文件管理器的路径 |
+| `` Win + ` `` | 打开文件内容搜索页面 |
+| `Alt + F` | 打开快速启动器，输入关键字立刻运行程序 |
+| `Alt + W` | 打开启动器面板 |
+
+| Web 界面快捷键 | 说明 |
+|---------------|------|
+| `Alt + 1` / `Alt + 2` / `Alt + 3` | 切换 Content Plugin |
+| `Alt + 4` | 在搜索和快速启动器页面切换搜索类型（文件夹和文件、文件夹、文件） |
+| `Alt + 1` / `Alt + 2` | 在启动器面板中切换分组 |
+| `Ctrl + Alt + 9` | 听觉搜索 |
+| `Ctrl + Alt + 0` | 收藏夹搜索 |
+| `Ctrl + Alt + ←/→` | 切换标签页 |
+| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + ←/→` | 切换分页 |
+| `↑/↓` | 选择搜索结果表格中的项目 |
+| `←/→` | 打开选中条目的菜单；预览视频时快退/快进 5 秒 |
+| `Ctrl + ←/→`（预览视频时） | 快退/快进 30 秒 |
+| `Alt + Enter` | 预览视频全屏 |
+| `Enter` | 执行菜单中的条目 |
+| `Space` | 远程快速预览选中的文件 |
+| `Alt + /` | 选中页面中的搜索内容 |
+| `Ctrl + Enter` | 在资源管理器中定位目标 |
+| `Ctrl + C` | 复制目标文件 |
+| `Ctrl + X` | 剪切目标文件 |
+
+---
 
 ## 内存占用对比
 FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进行索引，这个是对标anytxt文件内容搜索功能。FilePulse内存稳定后最终占用264MB，硬盘占用877MB。anytxt内存占用307MB，磁盘占用1.4GB。
@@ -193,91 +297,48 @@ FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进
 
 ---
 
-## 快捷键
+## 价格与授权
 
-| 全局快捷键 | 说明                                                       |
-|-------|----------------------------------------------------------|
-| alt+` | 打开文件名搜索页面，当对着一个windows的一个文件夹按alt+`，则会让搜索系统专门搜这个文件夹下的级联对象 |
-| win+` | 打开文件内容搜索页面                                               |
-| alt+f | 打开快速启动器，通过输入一些关键字立刻运行某一个程序      
-| alt+w | 打开启动器面板，用户可以自己添加一些路径图标，未来可以通过双击即可打开      
+- **专业版（Pro）**：¥99/年（人民币），每台设备附带 30 天免费试用，包含全部功能。
+- **企业版**：包含专业版全部功能，另提供批量授权管理、专属技术支持和优先功能更新，价格请联系获取。
 
-| web界面快捷键                                            | 说明               |
-|-----------------------------------------------------|------------------|
-| `Alt + 1` / `Alt + 2` / `Alt + 3`                   | 切换 Content Plugin |
-| `Alt + 4`                                           | 在搜索和快速启动器页面可以快速修改搜索类型（文件夹和文件，文件夹，文件） |
-| `Alt + 1` / `Alt + 2`                               | 在启动器面板是用来快速切换分组 |
-| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + 左右光标` | 切换分页             |
-| `上下光标键`                                             | 选择搜索结果表格中项目      |
-| `左右光标键`                                             | 对于选中条目打开菜单       |
-| `Enter键`                                            | 执行菜单中条目          |
-| `空格键`                                               | 选中文件进行远程快速预览        |
-| `Alt + /`                                           | 选中页面中的搜索内容        |
-| `Ctrl + Enter`                                      | 快速在资源管理器中定位目标位置        |
-| `Ctrl + C`                                          | 复制目标文件        |
-| `Ctrl + X`                                          | 剪切目标文件         |
-
+详见[价格页](https://www.filepulsesoft.com/zh/pricing)。
 
 ---
 
 ## 高级使用
 
-### **更换证书**
+以下内容在官网使用指南中有完整说明：
 
-自带证书为 **开发证书**，如需更换真实证书，替换 `certs` 目录下的文件。
+- [更换证书与开启 HTTP3](https://www.filepulsesoft.com/zh/guide#guide-advanced)：替换 `certs` 目录中的开发证书后，即可正常使用 HTTP3。
+- [高级表达式与文件内容高级搜索](https://www.filepulsesoft.com/zh/guide#guide-advanced)：简单表达式、高级表达式，以及普通搜索与线性搜索的各种模式。
+- [连接远程服务器与远程挂载盘符](https://www.filepulsesoft.com/zh/guide#guide-advanced)：包括 Windows WebDAV 和共享映射。
+- [config.json 配置参考](https://www.filepulsesoft.com/zh/guide#guide-configuration)：端口、监控盘符、热键、`max_batch` 等配置项。
+- [异常处理](https://www.filepulsesoft.com/zh/guide#guide-troubleshooting)：内容索引构建失败或卡住时的处理方法。
+- [开发者 API](https://www.filepulsesoft.com/zh/developers)：通过 API 调用 FilePulse 的搜索能力。
 
-### **开启 HTTP3**
+---
 
-默认同时开启 **HTTP2 / HTTP3**，但由于开发证书问题，可能会自动降级为 **HTTP2**。  
-更换为 **真实证书** 后，即可正常使用 **HTTP3**。
+## 更多资源
 
-### **高级表达式**
+- [使用指南](https://www.filepulsesoft.com/zh/guide)
+- [使用案例](https://www.filepulsesoft.com/zh/cases)
+- [更新日志](https://www.filepulsesoft.com/zh/changelog)
+- [历史版本](https://github.com/FilePulseSoft/FilePulse/releases)
+- [B 站视频教程](https://space.bilibili.com/3546884696180744)
+- [团队介绍](https://www.filepulsesoft.com/zh/team)
 
-当Advanced expression为关闭状态的时候为简单表达式，Search Content和Path编辑框，支持非（!）,与（空格），或（|），左括号（(
-），右括号（)）
+## 其他产品
 
-当Advanced expression为开启状态的时候为高级表达式，Search Content和Path编辑框，支持非<not>，与<and>，或<or>，左括号<left>
-，右括号<right>。
+| 产品 | 简介 |
+|------|------|
+| [PulseDNS](https://www.filepulsesoft.com/zh/pulsedns) | 高性能 DNS 服务器，支持 UDP/TCP/DoH/DoT/DoQ、智能缓存、广告拦截与实时监控（免费） |
+| [PulseGesture](https://www.filepulsesoft.com/zh/pulsegesture) | 用自定义鼠标手势对当前窗口执行快捷键、命令和应用专属动作，支持 Windows、macOS、Linux（核心功能免费） |
+| [PulseGate](https://www.filepulsesoft.com/zh/pulsegate) | 面向 OpenWrt 与 Linux 路由器的透明流量过滤与网关防护（免费） |
 
-### **文件内容高级搜索**
+## 联系与安全
 
-当Linear
-Search为关闭状态的时候为普通搜索，对应四种搜索模式：普通模式，正则表达式，前缀匹配，模糊匹配。其中模糊匹配性能最差，尽量避免使用。前缀匹配必须要有两个分词开始，而在简单表达式又以空格分隔，所以前缀匹配需要用高级表达式。
-
-当Linear Search为开启状态的时候为线性搜索，对应两种搜索模式：通配符搜索，正则表达式搜索。两者都是对所有需要查询的文件进行逐个匹配，性能会变差。
-
-### **连接远程服务器**
-在登入界面直接的API Base URL中直接输入远程服务器的地址和端口号，例如 `https://abc.com:443`，然后输入用户名和密码即可连接到远程服务器。
-
-### **远程挂载盘符**
-1. Remote Servers中添加目标服务器的地址和端口号用户名和密码，系统会自动连接到目标服务器。http2和http3在写地址的时候用https://，http1.1用http://。
-2. 连接后需要将目标服务器的盘符挂载到本地盘符，点击Mount Servers，选择刚才连接的server name，在回调的地址写正在访问的服务器地址。
-3. mount需要大约几秒根据目标服务器文件多少而定，完成后就可以搜索远程服务器的文件名和文件内容了，就像在本地一样，搜索远程文件内容会传输大量数据，建议使用score模式只取top10。
-
-### **配置修改**
-
-一些配置目前还无法在web界面修改，需要手动修改配置文件 `config.json`。
-
-server_name是服务器名称。
-
-username，password，last_password_change是管理员账户的信息，此信息已经可以在web界面修改，密码一旦修改，所有过去签发的token将失效，例如浏览器记住了token，当密码修改后，再用旧的token搜索将被服务器拒绝。
-
-port_https和port_http是服务器使用的端口
-
-drive_list是服务器上监控的盘符列表，如果一旦修改drive_list，最好删除index文件夹，让搜索内容重新构建。
-
-hot_keys是热键，现在有两种default_page就是按一个快捷键打开一个页面，current_path则是检查是否是一个windows文件夹，如果是则打开搜索系统专门搜这个文件夹下的级联对象。
-
-open_link_after_boot表示软件启动后是否自动打开浏览器。
-
-max_batch这个是批量处理大小，数值越大，内容搜索系统构建速度越快，但对机器性能要求越高，默认数值是10十分保守。我的机器内存够大，CPU够快，SSD够快，所以我设置为500，构建速度提升巨大。
-
-### **异常处理**
-
-如果搜索内容构建的时候无法分配内存，是max_batch设置过大，只需要修改`config.json` 文件，将 `max_batch` 设置为更小的值即可。然后重新运行。
-
-如果搜索内容就构建卡住了，可以把`rules.json`里面的rules里面条目都删掉，相当于清理掉所有的规则，然后重新运行。
-
-构建结果在`index`
-目录下，可以随时删掉目录，重新构建，个人建议不要构建过大的纯文本，比如一个word文档500MB，但是里面大多是图片不会有问题，但是如果一个500MB的纯文本文件，内容是纯文字，那么搜索系统可能会花费很长的时间构建。而且这么大的纯文本文件在构建期间会花费巨量内存。
+- 商务与技术支持：[inquiry@filepulsesoft.com](mailto:inquiry@filepulsesoft.com)
+- 请只从官网 [filepulsesoft.com](https://www.filepulsesoft.com) 或 GitHub 组织 [FilePulseSoft](https://github.com/FilePulseSoft) 下载 FilePulse。
+- 发现安全问题，请按[安全说明](https://www.filepulsesoft.com/zh/security)报告。
 

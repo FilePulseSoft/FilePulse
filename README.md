@@ -1,257 +1,254 @@
-﻿# FilePulse 简介，2.37.1 正式版发布，不需要转义，正式原生支持Windows、Mac、Linux同时支持x86_64和aarch64双架构，不同操作系统的版本功能完全一样。由于加壳，杀毒可能误报，请杀毒软件添加信任，媒体测试可以申请无壳版本。
+﻿**English** | [简体中文](README.zh-CN.md)
 
-FilePulse 是一款高效的对象信息搜索工具，对象包括 **文件** 和 **文件夹**，支持 **中文搜索**、**拼音搜索**、**拼音首字母搜索**、**文件内容搜索** 与 **集群搜索**。  
-产品提供完整工作流：**文件名搜索 + 文件内容搜索 + 快速启动器 + 文件去重 + 远程预览与传输 + 文件夹自动远程同步 + 快速预览 + 共享访问**。  
-文件夹大小可 **实时计算**，文件变动会 **自动同步** 到本系统，系统支持 **HTTP1.1/HTTP2/HTTP3** 协议。
+# FilePulse 2.37.1 Official Release — runs natively on Windows, macOS, and Linux with both x86_64 and aarch64 builds (no translation layer required), and every operating system gets exactly the same features. The executable is packed, so antivirus software may report a false positive; please add it to your trusted list. Media reviewers can request an unpacked build for testing.
 
-在未超频 **7900x + DDR5 + M.2 PCIe 4.0 固态硬盘** 及 **Windows 11 24h2** 系统下，FilePulse 可以实现：
+FilePulse is a high-performance search tool for **files** and **folders**. It supports **Chinese search**, **Pinyin search**, **Pinyin initials search**, **file content search**, and **cluster search**.  
+It provides a complete workflow: **file name search + file content search + Quick Launch + file deduplication + remote preview and transfer + automatic remote folder sync + quick preview + shared access**.  
+Folder sizes are calculated **in real time**, file changes are **synced automatically**, and the system supports the **HTTP/1.1, HTTP/2, and HTTP/3** protocols.
 
-- **1.95 秒** 全硬盘扫描 **200 万个对象**
-- **文件名单次查询** 性能 **8.35–9.67 毫秒**
+On a non-overclocked **7900X + DDR5 + M.2 PCIe 4.0 SSD** running **Windows 11 24H2**, FilePulse achieves:
 
----
-## 核心功能
-- 核心功能1：文件名搜索（类似 Everything），支持复杂筛选，毫秒级响应。
-- 核心功能2：文件内容搜索（类似 AnyTXT），支持提前按文件名条件筛选索引范围，检索响应快。配置相应的 OCR 处理器后，也可搜索截图、扫描 PDF 和文档内嵌图片中的文字。
-- 核心功能3：快速启动器（类似 Listary），按习惯排序结果，快速定位并启动。
-- 核心功能4：文件去重，按大小与特征快速比对重复文件，支持安全复核与清理。
-- 核心功能5：远程预览与传输，支持跨节点预览、上传、下载与远程定位。
-- 核心功能6：文件夹自动远程同步，支持本地/远程目录映射、周期同步、稳定重连与删除记录追踪。
-- 核心功能7：共享访问，支持受控共享入口，便于协作分发。
-- 核心功能8：启动器面板（类似音速启动），可整理常用工具并一键启动。
-- 核心功能9：视觉搜索，用图片、截图或视频查找相似图片或匹配的视频片段。
-- 核心功能10：听觉搜索，用一段声音在已索引的音视频中查找同一录音，并定位到出现的时间。
-- 核心功能11：浏览器收藏夹搜索，跨本机浏览器按标题、网址或收藏夹路径查找，并在原浏览器中打开。
-- 扩展能力：集群组网，最多支持 256 台服务器，节点平等，支持跨节点搜索与远程操作。
+- A full-disk scan of **2 million objects** in **1.95 seconds**
+- **Single file name queries** in **8.35–9.67 milliseconds**
 
 ---
-
-## 全链路工作流（v2.37.1）
-
-1. 文件名搜索：按名称、路径、大小、扩展名快速筛选。
-2. 文件内容搜索：支持全文检索、评分排序与命中高亮。
-3. 快速启动器：按关键字快速启动应用与目录。
-4. 文件去重：定位冗余文件并进行安全清理。
-5. 远程传输：跨节点上传、下载、定位文件。
-6. 文件夹自动远程同步：本地与远程映射目录持续自动同步，更新更省心。
-7. 快速预览：轻量预览文档、图片与多媒体内容。
-8. 共享访问：按需生成共享入口，便于协作交付。
+## Core Features
+- Core feature 1: File name search (similar to Everything) with advanced filters and millisecond responses.
+- Core feature 2: File content search (similar to AnyTXT). You can narrow the indexed scope by file name conditions first for fast retrieval. With a matching OCR processor configured, it can also search text in screenshots, scanned PDFs, and images embedded in documents.
+- Core feature 3: Quick Launch (similar to Listary) ranks results by your habits so you can find and launch things fast.
+- Core feature 4: File deduplication quickly compares files by size and fingerprint, with safe review and cleanup.
+- Core feature 5: Remote preview and transfer, with cross-node preview, upload, download, and remote file location.
+- Core feature 6: Automatic remote folder sync, with local/remote folder mapping, scheduled sync, stable reconnection, and deletion tracking.
+- Core feature 7: Shared access with controlled share links for easy collaboration and distribution.
+- Core feature 8: Launcher Panel (similar to a quick-launch dock) to organize frequently used tools and launch them with one click.
+- Core feature 9: Visual search — use an image, screenshot, or video to find similar images or matching video clips.
+- Core feature 10: Audio search — use a sound clip to find the same recording in indexed audio and video, and jump to the time it appears.
+- Core feature 11: Browser bookmark search across local browsers by title, URL, or bookmark folder path, opening results in the original browser.
+- Extended capability: Cluster networking with up to 256 servers. All nodes are equal and support cross-node search and remote operations.
 
 ---
 
-## 相对于其他同类产品的优势
+## End-to-End Workflow (v2.37.1)
 
-1. **文件名核心搜索算法自主可控**，未套壳任何现成的磁盘搜索系统。
-2. **支持文件内容搜索**，文件保存后，符合索引规则的文件内容会实时更新到搜索索引中。
-3. **支持集群搜索**，最多支持 **256 台服务器组成集群**，每一个节点是平等的，可选是否跟踪目标磁盘变动。
-4. **支持远程操作**，包括 **远程下载**、**远程定位资源管理器中文件**、**普通权限打开远程节点文件**、**管理员权限打开远程节点文件
-   **。
-5. **支持复杂逻辑表达式**，包括非、与、或、左括号、右括号。
-6. 支持 **高性能拼音搜索**、**拼音首字母搜索**、**中文搜索**。
-7. **支持 HTTP1.1/HTTP2 / HTTP3 协议**，可 **远程操作** 与 **远程复杂查询**，支持 **远程播放**。
-8. **文件夹大小实时计算**，所有数据 **实时同步**。
-9. **内存动态增减**，当大量文件删除时，内存会 **自动回收**。
-10. **支持暗色模式**
+1. File name search: filter quickly by name, path, size, and extension.
+2. File content search: full-text search, relevance ranking, and match highlighting.
+3. Quick Launch: launch apps and folders instantly by keyword.
+4. File deduplication: find redundant files and clean them up safely.
+5. Remote transfer: upload, download, and locate files across nodes.
+6. Automatic remote folder sync: local and remote mapped folders stay in sync automatically.
+7. Quick preview: lightweight preview of documents, images, and media.
+8. Shared access: create share links on demand for easy collaboration and delivery.
 
-## 下载地址
+---
+
+## Advantages Over Similar Products
+
+1. **The core file name search algorithm is fully in-house** and is not a wrapper around any existing disk search system.
+2. **File content search is supported.** Once a file is saved, the content of files matching the index rules is updated in the search index in real time.
+3. **Cluster search is supported**, with up to **256 servers in one cluster**. Every node is equal, and tracking changes on target disks is optional.
+4. **Remote operations are supported**, including **remote download**, **locating remote files in File Explorer**, **opening remote node files with normal privileges**, and **opening remote node files with administrator privileges**.
+5. **Complex logical expressions are supported**, including NOT, AND, OR, and parentheses.
+6. **High-performance Pinyin search**, **Pinyin initials search**, and **Chinese search** are supported.
+7. **HTTP/1.1, HTTP/2, and HTTP/3 are supported**, enabling **remote operations**, **complex remote queries**, and **remote playback**.
+8. **Folder sizes are calculated in real time**, and all data is **synced in real time**.
+9. **Memory grows and shrinks dynamically**; when a large number of files are deleted, memory is **reclaimed automatically**.
+10. **Dark mode is supported.**
+
+## Downloads
 
 - [https://github.com/FilePulseSoft/FilePulse/releases](https://github.com/FilePulseSoft/FilePulse/releases/)
 - [https://www.filepulsesoft.com](https://www.filepulsesoft.com/)
 
-## 视频教程
+## Video Tutorials
 - [https://space.bilibili.com/3546884696180744](https://space.bilibili.com/3546884696180744)
 
-## 团队介绍
+## Team
 - [https://www.filepulsesoft.com/team](https://www.filepulsesoft.com/team)
 
 ---
 
-## 启动说明
+## Getting Started
 
-1. **Windows 下双击 `FilePulse.exe` 启动**，程序会在需要时自动提权。
-2. **打开浏览器**，打开`http://127.0.0.1`然后输入默认用户名和密码都是`root`即可进入搜索页面
+1. **On Windows, double-click `FilePulse.exe` to start.** The program elevates its privileges automatically when needed.
+2. **Open a browser**, go to `http://127.0.0.1`, and sign in with the default username and password, both `root`, to reach the search page.
 
-### 注意事项
-- 下载程序后如果FilePulse.exe图标上显示一个盾牌，请将其放置到其他文件夹直到没有盾牌为止，否则会影响以普通权限打开某一个目标，如果你不需要这个功能可以忽略。
-- 如果以普通方式运行，程序会自动切换至管理员权限，但是请不要在FilePulse.exe属性的兼容性标签中设置以管理员身份运行此程序，如果设置兼容性将会和前面提到的一样无法使用普通权限打开某一目标，如果你不需要这个功能可以忽略。
-- 如果出现“卷更改日志处于非活动状态”则说明有一个盘符有问题，你需要修改config.json将drive_list移除有问题的盘符。
-- 版本升级后最好将新下载的FilePulse单独放到一个新文件夹，以免旧的配置和新的配置冲突。
-- 软件目前加了壳，可能会引起杀毒软件误报，请将FilePulse.exe添加为白名单即可解决。
-- 新用户30天免费试用
+### Notes
+- If the FilePulse.exe icon shows a shield after downloading, move it to another folder until the shield disappears. Otherwise, opening a target with normal privileges will not work. You can ignore this if you do not need that feature.
+- When run normally, the program switches to administrator privileges automatically. Do not enable "Run this program as an administrator" on the Compatibility tab of FilePulse.exe's properties; as mentioned above, that also prevents opening targets with normal privileges. You can ignore this if you do not need that feature.
+- If you see "The volume change journal is not active", one of the drives has a problem. Edit config.json and remove that drive from drive_list.
+- After upgrading, it is best to put the newly downloaded FilePulse in a new folder so old and new configurations do not conflict.
+- The software is currently packed, which may trigger antivirus false positives. Add FilePulse.exe to your allowlist to resolve this.
+- New users get a 30-day free trial.
 
-## 内存占用对比
-FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进行索引，这个是对标anytxt文件内容搜索功能。FilePulse内存稳定后最终占用264MB，硬盘占用877MB。anytxt内存占用307MB，磁盘占用1.4GB。
+## Memory Usage Comparison
+FilePulse indexed 2.27 million file names across the whole disk plus the content of 71,120 Python files, benchmarked against AnyTXT's file content search. After memory stabilized, FilePulse used 264 MB of RAM and 877 MB of disk space, while AnyTXT used 307 MB of RAM and 1.4 GB of disk space.
 
-仅文件名搜索场景对标 Everything，因为 Everything 对文件内容搜索的支持还在初级阶段。内存稳定后，FilePulse 与 Everything 的内存占用几乎一样，都约 246MB。Everything 采用双进程模式，FilePulse 使用不内置浏览器版本，以公平比较算法性能。
+For file-name-only search, FilePulse is benchmarked against Everything, since Everything's file content search support is still basic. After memory stabilized, FilePulse and Everything used almost the same amount of memory, about 246 MB each. Everything runs in dual-process mode, and FilePulse was tested without the built-in browser for a fair comparison of algorithm performance.
 
-## 与everything的比较文件名搜索，时间统计方式为浏览器请求查询接口，服务器等待响应时间，全部测速都非命中缓存
+## File Name Search vs. Everything (timing measures server response time for query API requests from the browser; all tests are cache misses)
 
-用户的版本可能是加壳的，会导致性能下降，媒体性能测试可以申请无壳版本，未来将全面提供无壳版本。
+The version available to users may be packed, which reduces performance. Media reviewers can request an unpacked build for performance testing, and unpacked builds will be fully available in the future.
 
-| 测试项目                            | FilePulse 2.37.1 (自带统计文件夹大小和扩展名索引)                                                       | Everything 1.4.1.1026+统计文件夹大小+扩展名索引 | Everything1.5.0.1391a+统计文件夹大小+扩展名索引        |
-|---------------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------|--------------------------------------------|
-| 200万文件扫描全盘速度+构建存储结构速度           | <span style="color: red;">1.95秒</span>                                                        | 5.73秒                               | 4.26秒                                      |
-| 200万文件查询一个大小写不敏感字母并修改时间降序排序     | 8.97毫秒                                                                                       | 10.18毫秒                             | 10.10毫秒                                    |
-| 200万文件查询两个大小写不敏感字母并修改时间降序排序     | 9.67毫秒                                                                                        | 13.08毫秒                             | 10.30毫秒                                     |
-| 200万文件查询三个大小写不敏感字母并修改时间降序排序     | 8.35毫秒                                                                                        | 13.95毫秒                             | 9.28毫秒                                     |
-| 200万文件查询拼音一个大小写不敏感字母并修改时间降序排序   | <span style="color: red;">9.93毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 200万文件查询拼音两个大小写不敏感字母并修改时间降序排序   | <span style="color: red;">15.15毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 200万文件查询拼音三个大小写不敏感字母并修改时间降序排序   | <span style="color: red;">14.14毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 200万文件查询拼音首字母一个大小写不敏感字母并修改时间降序排序 | <span style="color: red;">10.31毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 200万文件查询拼音首字母两个大小写不敏感字母并修改时间降序排序 | <span style="color: red;">15.59毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 200万文件查询拼音首字母三个大小写不敏感字母并修改时间降序排序 | <span style="color: red;">15.48毫秒</span>                                                      | 不原生支持                               | 不原生支持                                      |
-| 支持HTTP1协议                       | <span style="color: red;">支持HTTP1.1</span>                                                    | 仅支持老旧HTTP1.0                        | 仅支持老旧HTTP1.0                               |
-| 支持HTTP2协议                       | <span style="color: red;">支持HTTP2</span>                                                      | 不支持                                 | 不支持                                        |
-| 支持HTTP3协议                       | <span style="color: red;">支持HTTP3</span>                                                      | 不支持                                 | 不支持                                        |
-| 支持复杂逻辑表达式                       | 支持                                                                                            | 支持                                  | 支持                                         |
-| 支持正则表达式                         | 支持                                                                                            | 支持                                  | 支持                                         |
-| 对目标同时按文件名和文件路径双层筛选              | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 文件大小/文件夹大小筛选/排序                 | 支持                                                                                            | 支持                                  | 支持                                         |
-| 修改时间筛选/排序                       | 支持                                                                                            | 支持                                  | 支持                                         |
-| 文件名筛选/排序                        | 支持                                                                                            | 支持                                  | 支持                                         |
-| 文件路径筛选/排序                       | 支持                                                                                            | 支持                                  | 支持                                         |
-| 扩展名筛选/排序                        | 支持                                                                                            | 支持                                  | 支持                                         |
-| 自定义格式筛选                         | 支持                                                                                            | 支持                                  | 支持                                         |
-| 大小写不敏感匹配                        | 支持                                                                                            | 支持                                  | 支持                                         |
-| 前缀匹配                            | 支持                                                                                            | 支持                                  | 支持                                         |
-| 后缀匹配                            | 支持                                                                                            | 支持                                  | 支持                                         |
-| 全字匹配                            | 支持                                                                                            | 支持                                  | 支持                                         |
-| 变音字符匹配                          | 支持                                                                                            | 支持                                  | 支持                                         |
-| 忽略符号匹配                          | <span style="color: green;">支持</span>                                                         | 不支持                                 | <span style="color: green;">支持</span>      |
-| 忽略空白字符匹配                        | <span style="color: green;">支持</span>                                                         | 不支持                                 | <span style="color: green;">支持</span>      |
-| 组网集群文件名搜索                       | <span style="color: red;">支持，最多支持256台服务器组成集群，256台机器可以互相挂载其余节点数据，每一个节点是平等的，可选是否跟踪目标磁盘变动</span> | 不支持                                 | 有限，必须将远程盘符映射到本地盘符名称，不仅占用宝贵的本地盘符名称，而且使用很不方便 |
-| 普通权限打开远程节点文件                    | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 管理员权限打开远程节点文件                   | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 远程定位资源管理器中文件                    | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 远程文件下载                          | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 远程大文件断点续传                       | <span style="color: red;">HTTP1.1/2/3都支持断点续传</span>                                           | HTTP1.0不支持断点续传                      | HTTP1.0不支持断点续传                             |
-| 快速定位到某一个文件夹中搜索而非全局搜索            | <span style="color: red;">支持</span>                                                           | 不支持                                 | 不支持                                        |
-| 实时引擎，盘符任何变动都会实时同步到搜索系统中         | 支持                                                                                            | 支持                                  | 支持                                         |
-| 绿色单文件不需要安装                      | 支持                                                                                            | 支持                                  | 支持                                         |
+| Test Item                                                                              | FilePulse 2.37.1 (folder size and extension index built in)                                                                                                     | Everything 1.4.1.1026 + folder sizes + extension index | Everything 1.5.0.1391a + folder sizes + extension index                                                         |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| Full-disk scan of 2 million files + building the storage structure                      | <span style="color: red;">1.95 s</span>                                                                                                                              | 5.73 s                                                 | 4.26 s                                                                                                          |
+| 2 million files: query 1 case-insensitive letter, sort by modified time descending      | 8.97 ms                                                                                                                                                              | 10.18 ms                                               | 10.10 ms                                                                                                        |
+| 2 million files: query 2 case-insensitive letters, sort by modified time descending     | 9.67 ms                                                                                                                                                              | 13.08 ms                                               | 10.30 ms                                                                                                        |
+| 2 million files: query 3 case-insensitive letters, sort by modified time descending     | 8.35 ms                                                                                                                                                              | 13.95 ms                                               | 9.28 ms                                                                                                         |
+| 2 million files: Pinyin query, 1 case-insensitive letter, sort by modified time desc.   | <span style="color: red;">9.93 ms</span>                                                                                                                             | Not natively supported                                 | Not natively supported                                                                                          |
+| 2 million files: Pinyin query, 2 case-insensitive letters, sort by modified time desc.  | <span style="color: red;">15.15 ms</span>                                                                                                                            | Not natively supported                                 | Not natively supported                                                                                          |
+| 2 million files: Pinyin query, 3 case-insensitive letters, sort by modified time desc.  | <span style="color: red;">14.14 ms</span>                                                                                                                            | Not natively supported                                 | Not natively supported                                                                                          |
+| 2 million files: Pinyin initials, 1 case-insensitive letter, sort by modified time desc. | <span style="color: red;">10.31 ms</span>                                                                                                                            | Not natively supported                                 | Not natively supported                                                                                          |
+| 2 million files: Pinyin initials, 2 case-insensitive letters, sort by modified time desc. | <span style="color: red;">15.59 ms</span>                                                                                                                           | Not natively supported                                 | Not natively supported                                                                                          |
+| 2 million files: Pinyin initials, 3 case-insensitive letters, sort by modified time desc. | <span style="color: red;">15.48 ms</span>                                                                                                                           | Not natively supported                                 | Not natively supported                                                                                          |
+| HTTP/1 support                                                                          | <span style="color: red;">HTTP/1.1 supported</span>                                                                                                                  | Legacy HTTP/1.0 only                                   | Legacy HTTP/1.0 only                                                                                            |
+| HTTP/2 support                                                                          | <span style="color: red;">HTTP/2 supported</span>                                                                                                                    | Not supported                                          | Not supported                                                                                                   |
+| HTTP/3 support                                                                          | <span style="color: red;">HTTP/3 supported</span>                                                                                                                    | Not supported                                          | Not supported                                                                                                   |
+| Complex logical expressions                                                             | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Regular expressions                                                                     | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Two-level filtering by both file name and file path                                     | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| File size / folder size filtering and sorting                                           | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Modified time filtering and sorting                                                     | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| File name filtering and sorting                                                         | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| File path filtering and sorting                                                         | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Extension filtering and sorting                                                         | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Custom format filtering                                                                 | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Case-insensitive matching                                                               | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Prefix matching                                                                         | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Suffix matching                                                                         | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Whole-word matching                                                                     | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Diacritic matching                                                                      | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Ignore-punctuation matching                                                             | <span style="color: green;">Supported</span>                                                                                                                         | Not supported                                          | <span style="color: green;">Supported</span>                                                                    |
+| Ignore-whitespace matching                                                              | <span style="color: green;">Supported</span>                                                                                                                         | Not supported                                          | <span style="color: green;">Supported</span>                                                                    |
+| Networked cluster file name search                                                      | <span style="color: red;">Supported: clusters of up to 256 servers, each able to mount the data of all other nodes; every node is equal, and tracking changes on target disks is optional</span> | Not supported                                          | Limited: remote drives must be mapped to local drive letters, which uses up scarce local drive letters and is inconvenient |
+| Open remote node files with normal privileges                                           | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| Open remote node files with administrator privileges                                    | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| Locate remote files in File Explorer                                                    | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| Remote file download                                                                    | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| Resumable downloads of large remote files                                               | <span style="color: red;">Resumable downloads over HTTP/1.1, HTTP/2, and HTTP/3</span>                                                                               | HTTP/1.0 does not support resuming                     | HTTP/1.0 does not support resuming                                                                              |
+| Quickly scope a search to a specific folder instead of a global search                 | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
+| Real-time engine: every drive change is synced to the search system in real time        | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
+| Portable single file, no installation required                                          | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
 
-## 与anytxt的比较文件内容搜索，时间统计方式为浏览器请求查询接口，服务器等待响应时间，全部测速都非命中缓存
+## File Content Search vs. AnyTXT (timing measures server response time for query API requests from the browser; all tests are cache misses)
 
-| 测试项目                          | FilePulse 2.37.1                                                                                    | Anytxt 1.3.2477                   |
-|-------------------------------|----------------------------------------------------------------------------------------------------|-----------------------------------|
-| 2480个txt文件组成的小说，构建搜索系统        | <span style="color: red;">748毫秒（max_batch:500），2.18秒（max_batch:50），max_batch越大速度越快对机器性能要求越高</span> | 16.38秒                            | 
-| 在2480个文件中普通模式搜索一个词不排序         | <span style="color: red;">2.42毫秒</span>                                                            | 23毫秒                              |
-| 在2480个文件中普通模式搜索两个词不排序         | <span style="color: red;">2.52毫秒</span>                                                            | 23毫秒                              |
-| 在2480个文件中普通模式搜索三个词不排序         | <span style="color: red;">2.51毫秒</span>                                                            | 23毫秒                              |
-| 在2480个文件中全文使用正则表达式逐个匹配        | <span style="color: red;">9.03毫秒</span>                                                            | 90毫秒                              |
-| 在2480个文件中搜索一个词不排序高亮显示匹配部分片段预览 | <span style="color: red;">2.99毫秒</span>                                                            | 52.58毫秒                           |
-| 在2480个文件中搜索两个词不排序高亮显示匹配部分片段预览 | <span style="color: red;">2.75毫秒</span>                                                            | 49.22毫秒                           |
-| 在2480个文件中搜索两个词不排序高亮显示匹配部分片段预览 | <span style="color: red;">3.12毫秒</span>                                                            | 44.28毫秒                           |
-| 复杂表达式包括非，与，或，左括号，右括号          | <span style="color: red;">完整支持</span>                                                              | 不支持括号优先级                          | 
-| 实时引擎，盘符任何变动都会实时将内容同步到搜索系统中    | <span style="color: red;">完全实时系统，符合条件的文件保存的一瞬间立刻更新到搜索系统中</span>                                    | 不支持，定期扫描，无法实时更新                   |
-| 绿色单文件不需要安装                    | <span style="color: red;">完全绿色，不需要安装，打开即可使用</span>                                                 | 需要安装                              |
-| 遍历搜索系统所有文件逐个通配符搜索内容           | <span style="color: red;">支持，速度很快</span>                                                           | 支持，但速度极慢                          |
-| 遍历搜索系统所有文件逐个正则表达式搜索内容         | <span style="color: red;">支持，速度很快</span>                                                           | 支持，但速度极慢                          |
-| 分词普通搜索                        | <span style="color: red;">支持</span>                                                                | 支持                                |
-| 分词正则搜索                        | <span style="color: red;">支持</span>                                                                | 不确定，应该没有，没有明确说明有这个功能              |
-| 分词前缀搜索                        | <span style="color: red;">支持</span>                                                                | 不确定，应该没有，没有明确说明有这个功能              |
-| 模糊搜索                          | <span style="color: red;">支持</span>                                                                | 不支持                               |
-| 根据文档相关度排序                     | <span style="color: red;">支持</span>                                                                | 不支持                               |
-| 根据文件名搜索结果进行二次筛选               | <span style="color: red;">完整支持</span>                                                              | 不支持，仅支持粗粒度文件夹筛选，文件夹筛选不支持通配符或正则表达式 |
-| 根据文件完整路径排序                    | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                    |
-| 根据文件名排序                       | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
-| 根据修改时间排序                      | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
-| 根据扩展名排序                       | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
+| Test Item                                                                         | FilePulse 2.37.1                                                                                                                              | Anytxt 1.3.2477                                                                                   |
+|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| Build the search system for a novel made of 2,480 txt files                       | <span style="color: red;">748 ms (max_batch: 500), 2.18 s (max_batch: 50); a larger max_batch is faster but needs a more powerful machine</span>   | 16.38 s                                                                                           |
+| Normal mode, search 1 word across 2,480 files, unsorted                           | <span style="color: red;">2.42 ms</span>                                                                                                           | 23 ms                                                                                             |
+| Normal mode, search 2 words across 2,480 files, unsorted                          | <span style="color: red;">2.52 ms</span>                                                                                                           | 23 ms                                                                                             |
+| Normal mode, search 3 words across 2,480 files, unsorted                          | <span style="color: red;">2.51 ms</span>                                                                                                           | 23 ms                                                                                             |
+| Full-text regular expression matching file by file across 2,480 files             | <span style="color: red;">9.03 ms</span>                                                                                                           | 90 ms                                                                                             |
+| Search 1 word across 2,480 files, unsorted, with highlighted snippet previews     | <span style="color: red;">2.99 ms</span>                                                                                                           | 52.58 ms                                                                                          |
+| Search 2 words across 2,480 files, unsorted, with highlighted snippet previews    | <span style="color: red;">2.75 ms</span>                                                                                                           | 49.22 ms                                                                                          |
+| Search 2 words across 2,480 files, unsorted, with highlighted snippet previews    | <span style="color: red;">3.12 ms</span>                                                                                                           | 44.28 ms                                                                                          |
+| Complex expressions with NOT, AND, OR, and parentheses                            | <span style="color: red;">Fully supported</span>                                                                                                   | Parenthesis precedence not supported                                                              |
+| Real-time engine: every drive change syncs content to the search system instantly | <span style="color: red;">Fully real-time: matching files are updated in the search system the instant they are saved</span>                      | Not supported; periodic scans only, no real-time updates                                          |
+| Portable single file, no installation required                                    | <span style="color: red;">Fully portable, no installation, ready to use</span>                                                                     | Installation required                                                                             |
+| Wildcard content search through every file in the search system                   | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported, but extremely slow                                                                     |
+| Regular expression content search through every file in the search system         | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported, but extremely slow                                                                     |
+| Tokenized normal search                                                           | <span style="color: red;">Supported</span>                                                                                                         | Supported                                                                                         |
+| Tokenized regular expression search                                               | <span style="color: red;">Supported</span>                                                                                                         | Uncertain; probably not, as this feature is not documented                                        |
+| Tokenized prefix search                                                           | <span style="color: red;">Supported</span>                                                                                                         | Uncertain; probably not, as this feature is not documented                                        |
+| Fuzzy search                                                                      | <span style="color: red;">Supported</span>                                                                                                         | Not supported                                                                                     |
+| Sort by document relevance                                                        | <span style="color: red;">Supported</span>                                                                                                         | Not supported                                                                                     |
+| Secondary filtering based on file name search results                             | <span style="color: red;">Fully supported</span>                                                                                                   | Not supported; only coarse folder filtering, and folder filters do not support wildcards or regex |
+| Sort by full file path                                                            | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
+| Sort by file name                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
+| Sort by modified time                                                             | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
+| Sort by extension                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
 
 ---
 
-## 快速上手动画教程
+## Quick Start Animation
 
-录像会消耗性能，所以录像中显示的性能会略低于实际性能。
+Screen recording consumes system resources, so the performance shown in the recording is slightly lower than actual performance.
 
 ![example.gif](example.gif)
 
 ---
 
-## 快捷键
+## Keyboard Shortcuts
 
-| 全局快捷键 | 说明                                                       |
-|-------|----------------------------------------------------------|
-| alt+` | 打开文件名搜索页面，当对着一个windows的一个文件夹按alt+`，则会让搜索系统专门搜这个文件夹下的级联对象 |
-| win+` | 打开文件内容搜索页面                                               |
-| alt+f | 打开快速启动器，通过输入一些关键字立刻运行某一个程序      
-| alt+w | 打开启动器面板，用户可以自己添加一些路径图标，未来可以通过双击即可打开      
+| Global Shortcut | Description                                                                                                                         |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| alt+`           | Open the file name search page. Pressing alt+` while a Windows folder is focused makes the search system search only within that folder and its subfolders |
+| win+`           | Open the file content search page                                                                                                   |
+| alt+f           | Open Quick Launch to run a program instantly by typing a few keywords                                                               |
+| alt+w           | Open the Launcher Panel, where you can add your own path icons and open them later with a double-click                             |
 
-| web界面快捷键                                            | 说明               |
-|-----------------------------------------------------|------------------|
-| `Alt + 1` / `Alt + 2` / `Alt + 3`                   | 切换 Content Plugin |
-| `Alt + 4`                                           | 在搜索和快速启动器页面可以快速修改搜索类型（文件夹和文件，文件夹，文件） |
-| `Alt + 1` / `Alt + 2`                               | 在启动器面板是用来快速切换分组 |
-| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + 左右光标` | 切换分页             |
-| `上下光标键`                                             | 选择搜索结果表格中项目      |
-| `左右光标键`                                             | 对于选中条目打开菜单       |
-| `Enter键`                                            | 执行菜单中条目          |
-| `空格键`                                               | 选中文件进行远程快速预览        |
-| `Alt + /`                                           | 选中页面中的搜索内容        |
-| `Ctrl + Enter`                                      | 快速在资源管理器中定位目标位置        |
-| `Ctrl + C`                                          | 复制目标文件        |
-| `Ctrl + X`                                          | 剪切目标文件         |
+| Web UI Shortcut                                          | Description                                                                                         |
+|----------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| `Alt + 1` / `Alt + 2` / `Alt + 3`                        | Switch Content Plugin                                                                               |
+| `Alt + 4`                                                | On the search and Quick Launch pages, quickly change the search type (folders and files, folders, files) |
+| `Alt + 1` / `Alt + 2`                                    | In the Launcher Panel, quickly switch groups                                                        |
+| `Alt + Page Up` / `Alt + Page Down` / `Ctrl + Left/Right` | Switch pages                                                                                        |
+| `Up/Down arrow keys`                                     | Select items in the search results table                                                            |
+| `Left/Right arrow keys`                                  | Open the menu for the selected item                                                                 |
+| `Enter`                                                  | Run the menu item                                                                                   |
+| `Space`                                                  | Quick remote preview of the selected file                                                           |
+| `Alt + /`                                                | Select the search text on the page                                                                  |
+| `Ctrl + Enter`                                           | Quickly locate the target in File Explorer                                                          |
+| `Ctrl + C`                                               | Copy the target file                                                                                |
+| `Ctrl + X`                                               | Cut the target file                                                                                 |
 
 
 ---
 
-## 高级使用
+## Advanced Usage
 
-### **更换证书**
+### **Replacing the Certificate**
 
-自带证书为 **开发证书**，如需更换真实证书，替换 `certs` 目录下的文件。
+The bundled certificate is a **development certificate**. To use a real certificate, replace the files in the `certs` directory.
 
-### **开启 HTTP3**
+### **Enabling HTTP/3**
 
-默认同时开启 **HTTP2 / HTTP3**，但由于开发证书问题，可能会自动降级为 **HTTP2**。  
-更换为 **真实证书** 后，即可正常使用 **HTTP3**。
+**HTTP/2 and HTTP/3** are both enabled by default, but because of the development certificate, connections may fall back to **HTTP/2** automatically.  
+After switching to a **real certificate**, **HTTP/3** works normally.
 
-### **高级表达式**
+### **Advanced Expressions**
 
-当Advanced expression为关闭状态的时候为简单表达式，Search Content和Path编辑框，支持非（!）,与（空格），或（|），左括号（(
-），右括号（)）
+When Advanced expression is off, simple expressions are used. The Search Content and Path boxes support NOT (!), AND (space), OR (|), left parenthesis ((), and right parenthesis ()).
 
-当Advanced expression为开启状态的时候为高级表达式，Search Content和Path编辑框，支持非<not>，与<and>，或<or>，左括号<left>
-，右括号<right>。
+When Advanced expression is on, advanced expressions are used. The Search Content and Path boxes support NOT <not>, AND <and>, OR <or>, left parenthesis <left>, and right parenthesis <right>.
 
-### **文件内容高级搜索**
+### **Advanced File Content Search**
 
-当Linear
-Search为关闭状态的时候为普通搜索，对应四种搜索模式：普通模式，正则表达式，前缀匹配，模糊匹配。其中模糊匹配性能最差，尽量避免使用。前缀匹配必须要有两个分词开始，而在简单表达式又以空格分隔，所以前缀匹配需要用高级表达式。
+When Linear Search is off, normal search is used, with four search modes: normal, regular expression, prefix match, and fuzzy match. Fuzzy match has the worst performance and should be avoided when possible. Prefix match must start from at least two tokens, and simple expressions separate terms with spaces, so prefix match requires advanced expressions.
 
-当Linear Search为开启状态的时候为线性搜索，对应两种搜索模式：通配符搜索，正则表达式搜索。两者都是对所有需要查询的文件进行逐个匹配，性能会变差。
+When Linear Search is on, linear search is used, with two search modes: wildcard search and regular expression search. Both match every file that needs to be queried one by one, so performance is lower.
 
-### **连接远程服务器**
-在登入界面直接的API Base URL中直接输入远程服务器的地址和端口号，例如 `https://abc.com:443`，然后输入用户名和密码即可连接到远程服务器。
+### **Connecting to a Remote Server**
+On the login page, enter the remote server's address and port in the API Base URL field, for example `https://abc.com:443`, then enter the username and password to connect to the remote server.
 
-### **远程挂载盘符**
-1. Remote Servers中添加目标服务器的地址和端口号用户名和密码，系统会自动连接到目标服务器。http2和http3在写地址的时候用https://，http1.1用http://。
-2. 连接后需要将目标服务器的盘符挂载到本地盘符，点击Mount Servers，选择刚才连接的server name，在回调的地址写正在访问的服务器地址。
-3. mount需要大约几秒根据目标服务器文件多少而定，完成后就可以搜索远程服务器的文件名和文件内容了，就像在本地一样，搜索远程文件内容会传输大量数据，建议使用score模式只取top10。
+### **Mounting Remote Drives**
+1. Add the target server's address, port, username, and password under Remote Servers, and the system connects to the target server automatically. Use https:// in the address for HTTP/2 and HTTP/3, and http:// for HTTP/1.1.
+2. After connecting, mount the target server's drives locally: click Mount Servers, select the server name you just connected, and enter the address of the server you are currently accessing as the callback address.
+3. Mounting takes a few seconds depending on how many files the target server has. Once it finishes, you can search the remote server's file names and file contents just like local ones. Searching remote file contents transfers a large amount of data, so using score mode to fetch only the top 10 is recommended.
 
-### **配置修改**
+### **Changing the Configuration**
 
-一些配置目前还无法在web界面修改，需要手动修改配置文件 `config.json`。
+Some settings cannot be changed in the web UI yet and must be edited manually in the configuration file `config.json`.
 
-server_name是服务器名称。
+server_name is the server name.
 
-username，password，last_password_change是管理员账户的信息，此信息已经可以在web界面修改，密码一旦修改，所有过去签发的token将失效，例如浏览器记住了token，当密码修改后，再用旧的token搜索将被服务器拒绝。
+username, password, and last_password_change hold the administrator account information, which can now be changed in the web UI. Once the password is changed, all previously issued tokens become invalid. For example, if a browser has remembered a token, searches made with the old token will be rejected by the server after the password changes.
 
-port_https和port_http是服务器使用的端口
+port_https and port_http are the ports used by the server.
 
-drive_list是服务器上监控的盘符列表，如果一旦修改drive_list，最好删除index文件夹，让搜索内容重新构建。
+drive_list is the list of drives monitored on the server. If you change drive_list, it is best to delete the index folder so the content index is rebuilt.
 
-hot_keys是热键，现在有两种default_page就是按一个快捷键打开一个页面，current_path则是检查是否是一个windows文件夹，如果是则打开搜索系统专门搜这个文件夹下的级联对象。
+hot_keys defines the hotkeys. There are currently two types: default_page opens a page with a shortcut, and current_path checks whether the focus is a Windows folder and, if so, opens the search system scoped to that folder and its subfolders.
 
-open_link_after_boot表示软件启动后是否自动打开浏览器。
+open_link_after_boot controls whether the browser opens automatically after the software starts.
 
-max_batch这个是批量处理大小，数值越大，内容搜索系统构建速度越快，但对机器性能要求越高，默认数值是10十分保守。我的机器内存够大，CPU够快，SSD够快，所以我设置为500，构建速度提升巨大。
+max_batch is the batch size. A larger value builds the content search index faster but needs a more powerful machine. The default of 10 is very conservative. My machine has plenty of memory, a fast CPU, and a fast SSD, so I set it to 500, which speeds up building dramatically.
 
-### **异常处理**
+### **Troubleshooting**
 
-如果搜索内容构建的时候无法分配内存，是max_batch设置过大，只需要修改`config.json` 文件，将 `max_batch` 设置为更小的值即可。然后重新运行。
+If memory cannot be allocated while building the content index, max_batch is set too high. Edit `config.json`, set `max_batch` to a smaller value, and run the program again.
 
-如果搜索内容就构建卡住了，可以把`rules.json`里面的rules里面条目都删掉，相当于清理掉所有的规则，然后重新运行。
+If building the content index gets stuck, delete all entries under rules in `rules.json`, which clears all rules, and run the program again.
 
-构建结果在`index`
-目录下，可以随时删掉目录，重新构建，个人建议不要构建过大的纯文本，比如一个word文档500MB，但是里面大多是图片不会有问题，但是如果一个500MB的纯文本文件，内容是纯文字，那么搜索系统可能会花费很长的时间构建。而且这么大的纯文本文件在构建期间会花费巨量内存。
+Build results are stored in the `index` directory, which you can delete at any time to rebuild. I recommend not indexing extremely large plain-text files. For example, a 500 MB Word document that is mostly images is fine, but a 500 MB plain-text file full of text can take the search system a very long time to build, and such a large plain-text file also uses a huge amount of memory while building.
 

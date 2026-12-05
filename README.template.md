@@ -1,15 +1,42 @@
-**English** | [简体中文](README.zh-CN.md)
+<p align="right"><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
 
-# FilePulse {{VERSION}} Official Release — runs natively on Windows, macOS, and Linux with both x86_64 and aarch64 builds (no translation layer required), and every operating system gets exactly the same features. The executable is packed, so antivirus software may report a false positive; please add it to your trusted list. Media reviewers can request an unpacked build for testing.
+<div align="center">
 
-FilePulse is a high-performance search tool for **files** and **folders**. It supports **Chinese search**, **Pinyin search**, **Pinyin initials search**, **file content search**, and **cluster search**.  
-It provides a complete workflow: **file name search + file content search + Quick Launch + file deduplication + remote preview and transfer + automatic remote folder sync + quick preview + shared access**.  
-Folder sizes are calculated **in real time**, file changes are **synced automatically**, and the system supports the **HTTP/1.1, HTTP/2, and HTTP/3** protocols.
+# FilePulse
 
-On a non-overclocked **7900X + DDR5 + M.2 PCIe 4.0 SSD** running **Windows 11 24H2**, FilePulse achieves:
+**Millisecond file name & content search · Quick Launch · Cluster search**
 
-- A full-disk scan of **2 million objects** in **1.95 seconds**
-- **Single file name queries** in **8.35–9.67 milliseconds**
+![version](https://img.shields.io/badge/version-{{VERSION}}-2f80ed) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555) ![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-555)
+
+[Download](https://github.com/FilePulseSoft/FilePulse/releases) · [Website](https://www.filepulsesoft.com) · [Changelog](https://filepulsesoft.com/changelog) · [Video Tutorials](https://space.bilibili.com/3546884696180744)
+
+</div>
+
+- **Native everywhere**: Windows, macOS, and Linux on x86_64 and aarch64, running natively with no translation layer and identical features on every platform
+- **Fast**: scans 2 million files in 1.95 s; file name queries take just 8–10 ms
+- **Finds everything**: file names, file contents, Pinyin and Pinyin initials, images, audio, and browser bookmarks
+- **Scales out**: clusters of up to 256 servers over HTTP/1.1, HTTP/2, and HTTP/3
+
+> [!NOTE]
+> The executable is packed, so some antivirus software may flag it by mistake. Please add FilePulse to your trusted list. Media reviewers can request an unpacked build.
+
+---
+
+## Demo
+
+**Search** — Instant file name search with wildcards and filters.
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-search-1080.mp4"><img src="media/demo-search.webp" width="100%" alt="File name search demo"></a>
+
+**Content Search** — Find keywords inside files with highlighted snippets.
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-content-search-1080.mp4"><img src="media/demo-content-search.webp" width="100%" alt="Content search demo"></a>
+
+**Visual Search** — Search by image to find similar pictures and video clips.
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-visual-search-1080.mp4"><img src="media/demo-visual-search.webp" width="100%" alt="Visual search demo"></a>
+
+<sub>Click an animation to watch the 1080p video</sub>
 
 ---
 ## Core Features
@@ -87,6 +114,8 @@ For file-name-only search, FilePulse is benchmarked against Everything, since Ev
 
 ## File Name Search vs. Everything (timing measures server response time for query API requests from the browser; all tests are cache misses)
 
+Test environment: non-overclocked 7900X + DDR5 + M.2 PCIe 4.0 SSD, Windows 11 24H2.
+
 The version available to users may be packed, which reduces performance. Media reviewers can request an unpacked build for performance testing, and unpacked builds will be fully available in the future.
 
 | Test Item                                                                              | FilePulse {{VERSION}} (folder size and extension index built in)                                                                                                     | Everything 1.4.1.1026 + folder sizes + extension index | Everything 1.5.0.1391a + folder sizes + extension index                                                         |
@@ -157,14 +186,6 @@ The version available to users may be packed, which reduces performance. Media r
 | Sort by file name                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
 | Sort by modified time                                                             | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
 | Sort by extension                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
-
----
-
-## Quick Start Animation
-
-Screen recording consumes system resources, so the performance shown in the recording is slightly lower than actual performance.
-
-![example.gif](example.gif)
 
 ---
 

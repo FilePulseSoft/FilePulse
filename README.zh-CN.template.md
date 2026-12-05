@@ -1,15 +1,42 @@
-[English](README.md) | **简体中文**
+<p align="right"><a href="README.md">English</a> | <b>简体中文</b></p>
 
-# FilePulse 简介，{{VERSION}} 正式版发布，不需要转义，正式原生支持Windows、Mac、Linux同时支持x86_64和aarch64双架构，不同操作系统的版本功能完全一样。由于加壳，杀毒可能误报，请杀毒软件添加信任，媒体测试可以申请无壳版本。
+<div align="center">
 
-FilePulse 是一款高效的对象信息搜索工具，对象包括 **文件** 和 **文件夹**，支持 **中文搜索**、**拼音搜索**、**拼音首字母搜索**、**文件内容搜索** 与 **集群搜索**。  
-产品提供完整工作流：**文件名搜索 + 文件内容搜索 + 快速启动器 + 文件去重 + 远程预览与传输 + 文件夹自动远程同步 + 快速预览 + 共享访问**。  
-文件夹大小可 **实时计算**，文件变动会 **自动同步** 到本系统，系统支持 **HTTP1.1/HTTP2/HTTP3** 协议。
+# FilePulse
 
-在未超频 **7900x + DDR5 + M.2 PCIe 4.0 固态硬盘** 及 **Windows 11 24h2** 系统下，FilePulse 可以实现：
+**毫秒级文件名与内容搜索 · 快速启动 · 集群互联**
 
-- **1.95 秒** 全硬盘扫描 **200 万个对象**
-- **文件名单次查询** 性能 **8.35–9.67 毫秒**
+![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-{{VERSION}}-2f80ed) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS%20%7C%20Linux-555) ![架构](https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x86__64%20%7C%20aarch64-555)
+
+[下载](https://github.com/FilePulseSoft/FilePulse/releases) · [官网](https://www.filepulsesoft.com) · [更新日志](https://filepulsesoft.com/changelog) · [视频教程](https://space.bilibili.com/3546884696180744)
+
+</div>
+
+- **全平台原生**：Windows、macOS、Linux，x86_64 与 aarch64 双架构，原生运行无需转译，各平台功能完全一致
+- **极速**：1.95 秒扫描 200 万个文件，文件名查询仅需 8–10 毫秒
+- **搜得全**：文件名、文件内容、拼音/首字母、以图搜图、听音搜索、浏览器收藏夹
+- **可组网**：最多 256 台服务器组成集群，支持 HTTP/1.1、HTTP/2、HTTP/3
+
+> [!NOTE]
+> 安装包已加壳，部分杀毒软件可能误报，请将 FilePulse 加入信任列表。媒体评测可申请无壳版本。
+
+---
+
+## 功能演示
+
+**文件名搜索** — 毫秒级文件名搜索，支持通配符与拼音。
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-search-1080.mp4"><img src="media/demo-search.webp" width="100%" alt="文件名搜索演示"></a>
+
+**内容搜索** — 直达文件内的关键词，高亮显示命中片段。
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-content-search-1080.mp4"><img src="media/demo-content-search.webp" width="100%" alt="内容搜索演示"></a>
+
+**视觉搜索** — 以图搜图，找出相似图片与视频片段。
+
+<a href="https://www.filepulsesoft.com/videos/filepulse-visual-search-1080.mp4"><img src="media/demo-visual-search.webp" width="100%" alt="视觉搜索演示"></a>
+
+<sub>点击动画可观看 1080p 高清视频</sub>
 
 ---
 ## 核心功能
@@ -88,6 +115,8 @@ FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进
 
 ## 与everything的比较文件名搜索，时间统计方式为浏览器请求查询接口，服务器等待响应时间，全部测速都非命中缓存
 
+测试环境：未超频 7900X + DDR5 + M.2 PCIe 4.0 固态硬盘，Windows 11 24H2。
+
 用户的版本可能是加壳的，会导致性能下降，媒体性能测试可以申请无壳版本，未来将全面提供无壳版本。
 
 | 测试项目                            | FilePulse {{VERSION}} (自带统计文件夹大小和扩展名索引)                                                       | Everything 1.4.1.1026+统计文件夹大小+扩展名索引 | Everything1.5.0.1391a+统计文件夹大小+扩展名索引        |
@@ -158,14 +187,6 @@ FilePulse对全盘227万文件名索引，对全盘71120个python文件内容进
 | 根据文件名排序                       | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
 | 根据修改时间排序                      | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
 | 根据扩展名排序                       | <span style="color: red;">支持，有排序索引</span>                                                          | 有限制支持，文件多了排序很慢                   |
-
----
-
-## 快速上手动画教程
-
-录像会消耗性能，所以录像中显示的性能会略低于实际性能。
-
-![example.gif](example.gif)
 
 ---
 

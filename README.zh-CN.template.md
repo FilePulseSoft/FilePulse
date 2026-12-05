@@ -26,15 +26,15 @@
 
 **文件名搜索** — 毫秒级文件名搜索，支持通配符与拼音。
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-search-1080.mp4"><img src="media/demo-search.webp" width="100%" alt="文件名搜索演示"></a>
+<a href="https://github.com/user-attachments/assets/30739c15-38c2-4f6a-879a-96f00e97e527"><img src="media/demo-search.webp" width="100%" alt="文件名搜索演示"></a>
 
 **内容搜索** — 直达文件内的关键词，高亮显示命中片段。
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-content-search-1080.mp4"><img src="media/demo-content-search.webp" width="100%" alt="内容搜索演示"></a>
+<a href="https://github.com/user-attachments/assets/280d9eff-b7e2-4dec-884d-4dcca6ae6ef5"><img src="media/demo-content-search.webp" width="100%" alt="内容搜索演示"></a>
 
 **视觉搜索** — 以图搜图，找出相似图片与视频片段。
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-visual-search-1080.mp4"><img src="media/demo-visual-search.webp" width="100%" alt="视觉搜索演示"></a>
+<a href="https://github.com/user-attachments/assets/58f34339-bb54-4958-bf2a-b14bffb38f4b"><img src="media/demo-visual-search.webp" width="100%" alt="视觉搜索演示"></a>
 
 <sub>点击动画可观看 1080p 高清视频</sub>
 

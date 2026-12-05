@@ -26,15 +26,15 @@
 
 **Recherche** — Recherche instantanée par nom, avec jokers et filtres.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-search-1080.mp4"><img src="media/demo-search.webp" width="100%" alt="Démo de la recherche par nom de fichier"></a>
+<a href="https://github.com/user-attachments/assets/30739c15-38c2-4f6a-879a-96f00e97e527"><img src="media/demo-search.webp" width="100%" alt="Démo de la recherche par nom de fichier"></a>
 
 **Recherche de contenu** — Trouvez des mots dans les fichiers, extraits surlignés.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-content-search-1080.mp4"><img src="media/demo-content-search.webp" width="100%" alt="Démo de la recherche de contenu"></a>
+<a href="https://github.com/user-attachments/assets/280d9eff-b7e2-4dec-884d-4dcca6ae6ef5"><img src="media/demo-content-search.webp" width="100%" alt="Démo de la recherche de contenu"></a>
 
 **Recherche visuelle** — Cherchez par image : photos et extraits vidéo similaires.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-visual-search-1080.mp4"><img src="media/demo-visual-search.webp" width="100%" alt="Démo de la recherche visuelle"></a>
+<a href="https://github.com/user-attachments/assets/58f34339-bb54-4958-bf2a-b14bffb38f4b"><img src="media/demo-visual-search.webp" width="100%" alt="Démo de la recherche visuelle"></a>
 
 <sub>Cliquez sur une animation pour voir la vidéo en 1080p</sub>
 

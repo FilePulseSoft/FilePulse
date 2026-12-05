@@ -26,15 +26,15 @@
 
 **Поиск** — Мгновенный поиск по именам с масками и фильтрами.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-search-1080.mp4"><img src="media/demo-search.webp" width="100%" alt="Демонстрация поиска по имени файла"></a>
+<a href="https://github.com/user-attachments/assets/30739c15-38c2-4f6a-879a-96f00e97e527"><img src="media/demo-search.webp" width="100%" alt="Демонстрация поиска по имени файла"></a>
 
 **Поиск по содержимому** — Находите слова внутри файлов с подсветкой фрагментов.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-content-search-1080.mp4"><img src="media/demo-content-search.webp" width="100%" alt="Демонстрация поиска по содержимому"></a>
+<a href="https://github.com/user-attachments/assets/280d9eff-b7e2-4dec-884d-4dcca6ae6ef5"><img src="media/demo-content-search.webp" width="100%" alt="Демонстрация поиска по содержимому"></a>
 
 **Визуальный поиск** — Поиск по изображению: похожие фото и фрагменты видео.
 
-<a href="https://www.filepulsesoft.com/videos/filepulse-visual-search-1080.mp4"><img src="media/demo-visual-search.webp" width="100%" alt="Демонстрация визуального поиска"></a>
+<a href="https://github.com/user-attachments/assets/58f34339-bb54-4958-bf2a-b14bffb38f4b"><img src="media/demo-visual-search.webp" width="100%" alt="Демонстрация визуального поиска"></a>
 
 <sub>Нажмите на анимацию, чтобы посмотреть видео в 1080p</sub>
 

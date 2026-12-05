@@ -4,7 +4,7 @@
 
 # FilePulse
 
-**Millisecond file name & content search · Quick Launch · Cluster search**
+**FilePulse is a high-performance, cross-platform, distributed local search engine for file names, file contents, visual media, audio, and bookmarks.**
 
 ![version](https://img.shields.io/badge/version-2.37.1-2f80ed) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555) ![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-555)
 
@@ -13,9 +13,9 @@
 </div>
 
 - **Native everywhere**: Windows, macOS, and Linux on x86_64 and aarch64, running natively with no translation layer and identical features on every platform
-- **Fast**: scans 2 million files in 1.95 s; file name queries take just 8–10 ms
-- **Finds everything**: file names, file contents, Pinyin and Pinyin initials, images, audio, and browser bookmarks
-- **Scales out**: clusters of up to 256 servers over HTTP/1.1, HTTP/2, and HTTP/3
+- **High performance**: scans 2 million files in 1.95 s; file name queries take just 8–10 ms, with Pinyin and Pinyin initials support
+- **Distributed**: clusters of up to 256 servers with cross-node search and remote operations over HTTP/1.1, HTTP/2, and HTTP/3
+- **More than search**: Quick Launch, Launcher Panel, file deduplication, remote transfer, automatic folder sync, and shared access
 
 > [!NOTE]
 > The executable is packed, so some antivirus software may flag it by mistake. Please add FilePulse to your trusted list. Media reviewers can request an unpacked build.
@@ -59,12 +59,15 @@
 
 1. File name search: filter quickly by name, path, size, and extension.
 2. File content search: full-text search, relevance ranking, and match highlighting.
-3. Quick Launch: launch apps and folders instantly by keyword.
-4. File deduplication: find redundant files and clean them up safely.
-5. Remote transfer: upload, download, and locate files across nodes.
-6. Automatic remote folder sync: local and remote mapped folders stay in sync automatically.
-7. Quick preview: lightweight preview of documents, images, and media.
-8. Shared access: create share links on demand for easy collaboration and delivery.
+3. Visual search: use an image, screenshot, or video to find similar images and matching video clips.
+4. Audio search: use a sound clip to find the same recording and jump to the time it appears.
+5. Bookmark search: find bookmarks across browsers by title, URL, or bookmark folder path.
+6. Quick Launch: launch apps and folders instantly by keyword.
+7. File deduplication: find redundant files and clean them up safely.
+8. Remote transfer: upload, download, and locate files across nodes.
+9. Automatic remote folder sync: local and remote mapped folders stay in sync automatically.
+10. Quick preview: lightweight preview of documents, images, and media.
+11. Shared access: create share links on demand for easy collaboration and delivery.
 
 ---
 
@@ -72,14 +75,15 @@
 
 1. **The core file name search algorithm is fully in-house** and is not a wrapper around any existing disk search system.
 2. **File content search is supported.** Once a file is saved, the content of files matching the index rules is updated in the search index in real time.
-3. **Cluster search is supported**, with up to **256 servers in one cluster**. Every node is equal, and tracking changes on target disks is optional.
-4. **Remote operations are supported**, including **remote download**, **locating remote files in File Explorer**, **opening remote node files with normal privileges**, and **opening remote node files with administrator privileges**.
-5. **Complex logical expressions are supported**, including NOT, AND, OR, and parentheses.
-6. **High-performance Pinyin search**, **Pinyin initials search**, and **Chinese search** are supported.
-7. **HTTP/1.1, HTTP/2, and HTTP/3 are supported**, enabling **remote operations**, **complex remote queries**, and **remote playback**.
-8. **Folder sizes are calculated in real time**, and all data is **synced in real time**.
-9. **Memory grows and shrinks dynamically**; when a large number of files are deleted, memory is **reclaimed automatically**.
-10. **Dark mode is supported.**
+3. **Multimodal search is supported.** Use an image, screenshot, or video to find similar images and video clips, use a sound clip to find the moment it appears in audio and video, and search bookmarks across browsers. With OCR configured, you can also search text in images and scanned documents.
+4. **Cluster search is supported**, with up to **256 servers in one cluster**. Every node is equal, and tracking changes on target disks is optional.
+5. **Remote operations are supported**, including **remote download**, **locating remote files in File Explorer**, **opening remote node files with normal privileges**, and **opening remote node files with administrator privileges**.
+6. **Complex logical expressions are supported**, including NOT, AND, OR, and parentheses.
+7. **High-performance Pinyin search**, **Pinyin initials search**, and **Chinese search** are supported.
+8. **HTTP/1.1, HTTP/2, and HTTP/3 are supported**, enabling **remote operations**, **complex remote queries**, and **remote playback**.
+9. **Folder sizes are calculated in real time**, and all data is **synced in real time**.
+10. **Memory grows and shrinks dynamically**; when a large number of files are deleted, memory is **reclaimed automatically**.
+11. **Dark mode is supported.**
 
 ## Downloads
 
@@ -110,7 +114,7 @@
 ## Memory Usage Comparison
 FilePulse indexed 2.27 million file names across the whole disk plus the content of 71,120 Python files, benchmarked against AnyTXT's file content search. After memory stabilized, FilePulse used 264 MB of RAM and 877 MB of disk space, while AnyTXT used 307 MB of RAM and 1.4 GB of disk space.
 
-For file-name-only search, FilePulse is benchmarked against Everything, since Everything's file content search support is still basic. After memory stabilized, FilePulse and Everything used almost the same amount of memory, about 246 MB each. Everything runs in dual-process mode, and FilePulse was tested without the built-in browser for a fair comparison of algorithm performance.
+For file-name-only search, FilePulse is benchmarked against Everything, since Everything focuses mainly on file name search. After memory stabilized, FilePulse and Everything used almost the same amount of memory, about 246 MB each. Everything runs in dual-process mode, and FilePulse was tested without the built-in browser for a fair comparison of algorithm performance.
 
 ## File Name Search vs. Everything (timing measures server response time for query API requests from the browser; all tests are cache misses)
 
@@ -130,7 +134,7 @@ The version available to users may be packed, which reduces performance. Media r
 | 2 million files: Pinyin initials, 1 case-insensitive letter, sort by modified time desc. | <span style="color: red;">10.31 ms</span>                                                                                                                            | Not natively supported                                 | Not natively supported                                                                                          |
 | 2 million files: Pinyin initials, 2 case-insensitive letters, sort by modified time desc. | <span style="color: red;">15.59 ms</span>                                                                                                                           | Not natively supported                                 | Not natively supported                                                                                          |
 | 2 million files: Pinyin initials, 3 case-insensitive letters, sort by modified time desc. | <span style="color: red;">15.48 ms</span>                                                                                                                           | Not natively supported                                 | Not natively supported                                                                                          |
-| HTTP/1 support                                                                          | <span style="color: red;">HTTP/1.1 supported</span>                                                                                                                  | Legacy HTTP/1.0 only                                   | Legacy HTTP/1.0 only                                                                                            |
+| HTTP/1 support                                                                          | <span style="color: red;">HTTP/1.1 supported</span>                                                                                                                  | HTTP/1.0 only                                   | HTTP/1.0 only                                                                                            |
 | HTTP/2 support                                                                          | <span style="color: red;">HTTP/2 supported</span>                                                                                                                    | Not supported                                          | Not supported                                                                                                   |
 | HTTP/3 support                                                                          | <span style="color: red;">HTTP/3 supported</span>                                                                                                                    | Not supported                                          | Not supported                                                                                                   |
 | Complex logical expressions                                                             | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
@@ -149,7 +153,7 @@ The version available to users may be packed, which reduces performance. Media r
 | Diacritic matching                                                                      | Supported                                                                                                                                                            | Supported                                              | Supported                                                                                                       |
 | Ignore-punctuation matching                                                             | <span style="color: green;">Supported</span>                                                                                                                         | Not supported                                          | <span style="color: green;">Supported</span>                                                                    |
 | Ignore-whitespace matching                                                              | <span style="color: green;">Supported</span>                                                                                                                         | Not supported                                          | <span style="color: green;">Supported</span>                                                                    |
-| Networked cluster file name search                                                      | <span style="color: red;">Supported: clusters of up to 256 servers, each able to mount the data of all other nodes; every node is equal, and tracking changes on target disks is optional</span> | Not supported                                          | Limited: remote drives must be mapped to local drive letters, which uses up scarce local drive letters and is inconvenient |
+| Networked cluster file name search                                                      | <span style="color: red;">Supported: clusters of up to 256 servers, each able to mount the data of all other nodes; every node is equal, and tracking changes on target disks is optional</span> | Not supported                                          | Limited: remote drives must be mapped to local drive letters |
 | Open remote node files with normal privileges                                           | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
 | Open remote node files with administrator privileges                                    | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
 | Locate remote files in File Explorer                                                    | <span style="color: red;">Supported</span>                                                                                                                           | Not supported                                          | Not supported                                                                                                   |
@@ -172,20 +176,20 @@ The version available to users may be packed, which reduces performance. Media r
 | Search 2 words across 2,480 files, unsorted, with highlighted snippet previews    | <span style="color: red;">2.75 ms</span>                                                                                                           | 49.22 ms                                                                                          |
 | Search 2 words across 2,480 files, unsorted, with highlighted snippet previews    | <span style="color: red;">3.12 ms</span>                                                                                                           | 44.28 ms                                                                                          |
 | Complex expressions with NOT, AND, OR, and parentheses                            | <span style="color: red;">Fully supported</span>                                                                                                   | Parenthesis precedence not supported                                                              |
-| Real-time engine: every drive change syncs content to the search system instantly | <span style="color: red;">Fully real-time: matching files are updated in the search system the instant they are saved</span>                      | Not supported; periodic scans only, no real-time updates                                          |
+| Real-time engine: every drive change syncs content to the search system instantly | <span style="color: red;">Fully real-time: matching files are updated in the search system the instant they are saved</span>                      | Not supported; updated by periodic scans                                          |
 | Portable single file, no installation required                                    | <span style="color: red;">Fully portable, no installation, ready to use</span>                                                                     | Installation required                                                                             |
-| Wildcard content search through every file in the search system                   | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported, but extremely slow                                                                     |
-| Regular expression content search through every file in the search system         | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported, but extremely slow                                                                     |
+| Wildcard content search through every file in the search system                   | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported                                                                     |
+| Regular expression content search through every file in the search system         | <span style="color: red;">Supported, very fast</span>                                                                                              | Supported                                                                     |
 | Tokenized normal search                                                           | <span style="color: red;">Supported</span>                                                                                                         | Supported                                                                                         |
-| Tokenized regular expression search                                               | <span style="color: red;">Supported</span>                                                                                                         | Uncertain; probably not, as this feature is not documented                                        |
-| Tokenized prefix search                                                           | <span style="color: red;">Supported</span>                                                                                                         | Uncertain; probably not, as this feature is not documented                                        |
+| Tokenized regular expression search                                               | <span style="color: red;">Supported</span>                                                                                                         | Not officially documented                                        |
+| Tokenized prefix search                                                           | <span style="color: red;">Supported</span>                                                                                                         | Not officially documented                                        |
 | Fuzzy search                                                                      | <span style="color: red;">Supported</span>                                                                                                         | Not supported                                                                                     |
 | Sort by document relevance                                                        | <span style="color: red;">Supported</span>                                                                                                         | Not supported                                                                                     |
-| Secondary filtering based on file name search results                             | <span style="color: red;">Fully supported</span>                                                                                                   | Not supported; only coarse folder filtering, and folder filters do not support wildcards or regex |
-| Sort by full file path                                                            | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
-| Sort by file name                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
-| Sort by modified time                                                             | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
-| Sort by extension                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Limited; sorting gets very slow with many files                                                   |
+| Secondary filtering based on file name search results                             | <span style="color: red;">Fully supported</span>                                                                                                   | Not supported; folder filtering only (no wildcards or regex) |
+| Sort by full file path                                                            | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Supported; sorting takes longer with many files                                                   |
+| Sort by file name                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Supported; sorting takes longer with many files                                                   |
+| Sort by modified time                                                             | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Supported; sorting takes longer with many files                                                   |
+| Sort by extension                                                                 | <span style="color: red;">Supported, with a sort index</span>                                                                                      | Supported; sorting takes longer with many files                                                   |
 
 ---
 

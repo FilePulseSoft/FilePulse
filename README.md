@@ -6,7 +6,7 @@
 
 **FilePulse is a high-performance, cross-platform, distributed local search engine for file names, file contents, visual media, audio, and bookmarks.**
 
-![version](https://img.shields.io/badge/version-2.37.1-2f80ed) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555) ![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-555)
+![version](https://img.shields.io/badge/version-2.37.2-2f80ed) ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555) ![arch](https://img.shields.io/badge/arch-x86__64%20%7C%20aarch64-555)
 
 [Download](https://github.com/FilePulseSoft/FilePulse/releases) · [Website](https://www.filepulsesoft.com) · [Changelog](https://www.filepulsesoft.com/en/changelog) · [Video Tutorials](https://space.bilibili.com/3546884696180744)
 
@@ -226,7 +226,7 @@ Test environment: non-overclocked 7900X + DDR5 + M.2 PCIe 4.0 SSD, Windows 11 24
 
 The version available to users may be packed, which reduces performance. Media reviewers can request an unpacked build for performance testing, and unpacked builds will be fully available in the future.
 
-| Test Item                                                                              | FilePulse 2.37.1 (folder size and extension index built in)                                                                                                     | Everything 1.4.1.1026 + folder sizes + extension index | Everything 1.5.0.1391a + folder sizes + extension index                                                         |
+| Test Item                                                                              | FilePulse 2.37.2 (folder size and extension index built in)                                                                                                     | Everything 1.4.1.1026 + folder sizes + extension index | Everything 1.5.0.1391a + folder sizes + extension index                                                         |
 |----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | Full-disk scan of 2 million files + building the storage structure                      | <span style="color: red;">1.95 s</span>                                                                                                                              | 5.73 s                                                 | 4.26 s                                                                                                          |
 | 2 million files: query 1 case-insensitive letter, sort by modified time descending      | 8.97 ms                                                                                                                                                              | 10.18 ms                                               | 10.10 ms                                                                                                        |
@@ -269,7 +269,7 @@ The version available to users may be packed, which reduces performance. Media r
 
 ## File Content Search vs. AnyTXT (timing measures server response time for query API requests from the browser; all tests are cache misses)
 
-| Test Item                                                                         | FilePulse 2.37.1                                                                                                                              | Anytxt 1.3.2477                                                                                   |
+| Test Item                                                                         | FilePulse 2.37.2                                                                                                                              | Anytxt 1.3.2477                                                                                   |
 |-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | Build the search system for a novel made of 2,480 txt files                       | <span style="color: red;">748 ms (max_batch: 500), 2.18 s (max_batch: 50); a larger max_batch is faster but needs a more powerful machine</span>   | 16.38 s                                                                                           |
 | Normal mode, search 1 word across 2,480 files, unsorted                           | <span style="color: red;">2.42 ms</span>                                                                                                           | 23 ms                                                                                             |

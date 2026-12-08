@@ -6,7 +6,7 @@
 
 **FilePulse est un moteur de recherche local hautes performances, multiplateforme et distribué, pour les noms de fichiers, le contenu des fichiers, les médias visuels, l'audio et les favoris.**
 
-![version](https://img.shields.io/badge/version-2.37.2-2f80ed) ![plateforme](https://img.shields.io/badge/plateforme-Windows%20%7C%20macOS%20%7C%20Linux-555) ![architecture](https://img.shields.io/badge/architecture-x86__64%20%7C%20aarch64-555)
+![version](https://img.shields.io/badge/version-2.38.0-2f80ed) ![plateforme](https://img.shields.io/badge/plateforme-Windows%20%7C%20macOS%20%7C%20Linux-555) ![architecture](https://img.shields.io/badge/architecture-x86__64%20%7C%20aarch64-555)
 
 [Télécharger](https://github.com/FilePulseSoft/FilePulse/releases) · [Site officiel](https://www.filepulsesoft.com/fr) · [Journal des modifications](https://www.filepulsesoft.com/fr/changelog) · [Tutoriels vidéo](https://space.bilibili.com/3546884696180744)
 
@@ -226,7 +226,7 @@ Environnement de test : 7900X non overclocké + DDR5 + SSD M.2 PCIe 4.0, Windows
 
 La version distribuée peut être packée, ce qui réduit les performances. Les médias peuvent demander une version non packée pour leurs tests de performances ; les versions non packées seront généralisées à l'avenir.
 
-| Élément testé | FilePulse 2.37.2 (taille des dossiers et index des extensions intégrés) | Everything 1.4.1.1026 + taille des dossiers + index des extensions | Everything 1.5.0.1391a + taille des dossiers + index des extensions |
+| Élément testé | FilePulse 2.38.0 (taille des dossiers et index des extensions intégrés) | Everything 1.4.1.1026 + taille des dossiers + index des extensions | Everything 1.5.0.1391a + taille des dossiers + index des extensions |
 |---|---|---|---|
 | Analyse complète du disque (2 millions de fichiers) + construction de la structure de stockage | <span style="color: red;">1,95 s</span> | 5,73 s | 4,26 s |
 | 2 millions de fichiers : 1 lettre sans casse, tri par date de modification décroissante | 8,97 ms | 10,18 ms | 10,10 ms |
@@ -269,7 +269,7 @@ La version distribuée peut être packée, ce qui réduit les performances. Les 
 
 ## Recherche de contenu vs AnyTXT (temps de réponse du serveur aux requêtes de l'API de recherche envoyées par le navigateur ; tous les tests hors cache)
 
-| Élément testé | FilePulse 2.37.2 | Anytxt 1.3.2477 |
+| Élément testé | FilePulse 2.38.0 | Anytxt 1.3.2477 |
 |---|---|---|
 | Construction de l'index pour un roman composé de 2 480 fichiers txt | <span style="color: red;">748 ms (max_batch : 500), 2,18 s (max_batch : 50) ; un max_batch plus élevé est plus rapide mais demande une machine plus puissante</span> | 16,38 s |
 | Mode normal, recherche d'1 mot dans 2 480 fichiers, sans tri | <span style="color: red;">2,42 ms</span> | 23 ms |
